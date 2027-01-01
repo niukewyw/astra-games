@@ -11,7 +11,10 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile, BadZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-GAMES = ("iron-tide-exclusion", "undertow")
+GAMES = {
+    "iron-tide-exclusion": ("iron-tide-exclusion-core", "iron-tide-exclusion-textures"),
+    "undertow": ("undertow",),
+}
 RELEASES = "https://github.com/niukewyw/astra-games/releases/download"
 CHUNK = 1024 * 1024
 
@@ -72,10 +75,25 @@ def obtain(info, folder, tmp):
 
 
 def install(game, folder=None, verify=False):
-    info = json.loads((ROOT / "tools" / "assets" / f"{game}.json").read_text(encoding="utf-8"))
     root = ROOT / "games" / game
     if not root.is_dir() or root.resolve() != root:
         raise ValueError(f"Missing or redirected project directory: {root}")
+    seen = set()
+    plan = []
+    for part in GAMES[game]:
+        info = json.loads((ROOT / "tools" / "assets" / f"{part}.json").read_text(encoding="utf-8"))
+        if seen.intersection(info["files"]):
+            raise ValueError(f"Duplicate asset entries in {part}")
+        seen.update(info["files"])
+        missing = preflight(root, part, info, verify)
+        if missing:
+            plan.append((info, missing))
+    for info, missing in plan:
+        restore_pack(root, info, missing, folder)
+    print(f"{game}: all {len(seen)} files verified.")
+
+
+def preflight(root, game, info, verify):
     entries = info["files"]
     missing = {}
     changed = []
@@ -90,11 +108,14 @@ def install(game, folder=None, verify=False):
                          "Keep your edits or move those files aside before restoring.")
     if verify and missing:
         raise ValueError(f"{game}: {len(missing)} missing file(s), including {next(iter(missing))}")
-    if not missing:
-        print(f"{game}: all {len(entries)} files verified.")
-        return
-    # The staging directory is on the same volume as the project. No game
-    # files are installed until all requested bytes have been validated.
+    return missing
+
+
+def restore_pack(root, info, missing, folder):
+    entries = info["files"]
+    game = info["archive"]
+    # Verify the whole pack before installing any of its files. Completed
+    # packs remain in place if the next download is interrupted.
     needed = sum(entries[n][0] for n in missing) + (info["size"] if folder is None else 0)
     if shutil.disk_usage(root).free < needed:
         raise OSError(f"{game}: allow at least {needed / 2**30:.2f} GiB of free space")
@@ -121,7 +142,7 @@ def install(game, folder=None, verify=False):
             except OSError:  # Volumes without hard link support.
                 with (tmp / name).open("rb") as src, target.open("xb") as dst:
                     shutil.copyfileobj(src, dst, CHUNK)
-    print(f"{game}: restored {len(missing)} files, {len(entries)} verified.")
+    print(f"{game}: restored {len(missing)} files.")
 
 
 def main():

@@ -49,9 +49,9 @@ The Unreal suites cover contact and combat (346), water (32), controls (520), mo
 
 两款网页游戏在 Edge 离线测试中都没有远程请求或页面错误。触屏测试采用模拟输入。Unity 通过 1,222 项编辑器测试并重新构建了 Windows 版。虚幻引擎工程通过 1,145 项检查，并渲染了六个自动演练视图。独立 C++ 检查里重复执行的 346 项没有重复计数。
 
-The Windows downloads preserve the game files from the completed builds, with license and credit files added for publication. The two HTML downloads were rebuilt from the published sources. The archive installer was also tested by restoring and checking 1,078 files from both project packs.
+The Windows downloads preserve the game files from the completed builds, with license and credit files added for publication. The two HTML downloads were rebuilt from the published sources. The archive installer was also tested by restoring and checking 1,079 files from three ZIPs, including the bundled font license.
 
-Windows 试玩包保留原交付版本中的游戏文件，补充随包许可与署名。两款 HTML 试玩包由本次公开源码重新构建。两个工程素材包共 1,078 个文件，均在本地完成还原与校验。
+Windows 试玩包保留原交付版本中的游戏文件，补充随包许可与署名。两款 HTML 试玩包由本次公开源码重新构建。两个工程的三个素材压缩包共 1,079 个文件，含随包字体许可，均在本地完成还原与校验。
 
 ## Limits and scope · 已知限制
 

@@ -54,6 +54,7 @@ node_modules/
 # Binary release packs are managed by tools/restore_assets.py
 /games/undertow/Content/Payload/
 /games/iron-tide-exclusion/ArtSource/Foundry/Bathyal/Irradiance.gz
+/games/iron-tide-exclusion/ArtSource/Fonts/NotoSansCJK-LICENSE.txt
 /games/iron-tide-exclusion/Assets/**/*.fbx
 /games/iron-tide-exclusion/Assets/**/*.fbx.meta
 /games/iron-tide-exclusion/Assets/**/*.png

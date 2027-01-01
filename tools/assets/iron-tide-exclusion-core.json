@@ -1,8 +1,8 @@
 {
   "release": "v1.0.0",
-  "archive": "Iron-Tide-Exclusion-Project-Assets.zip",
-  "size": 1612709413,
-  "sha256": "e449db41cf01656a6af868ec7ed3845621e04bde416abb466c14ee7745144faf",
+  "archive": "Iron-Tide-Exclusion-Core-Assets.zip",
+  "size": 814733503,
+  "sha256": "4321620bb5d6f455bcd16f6dc77b212de0c11ebc298b75d557458efbec0a4390",
   "files": {
     "ArtSource/Foundry/Bathyal/Irradiance.gz": [
       5359543,
@@ -16,22 +16,6 @@
       3063,
       "b84b4c2eb1cfc045888e6ad9f5e2b2de2c657bfb31b091bab6ac4f0aa7f07b93"
     ],
-    "Assets/Art/Armory/A4/A4_Coat.png": [
-      24743686,
-      "ae359649adb3f06f41a52cc4f6e14a0f8596bc3c03d26eb3a045445713f2b02c"
-    ],
-    "Assets/Art/Armory/A4/A4_Coat.png.meta": [
-      3069,
-      "b04c0493affaa0dc52e36470d54f790511eb3ca54d6e22ed91be433cab3db20e"
-    ],
-    "Assets/Art/Armory/A4/A4_Response.png": [
-      24102124,
-      "410582b58a60769bc69058360a0488790fffcc3db3abb7a08bd6bd2a87da3510"
-    ],
-    "Assets/Art/Armory/A4/A4_Response.png.meta": [
-      3069,
-      "0c7e6d0467d2e64f12a1c5d595e4b33da47f56ea1a20de17f2a67bf762e6dd35"
-    ],
     "Assets/Art/Armory/A4/Field/A4.fbx": [
       239916,
       "91f0a4d2dcdc558e56dcd8769977eef67c7eff49d74a87eaa298ad41a9b4a377"
@@ -39,22 +23,6 @@
     "Assets/Art/Armory/A4/Field/A4.fbx.meta": [
       3063,
       "81b718dbf020b592f475d5c8179e4ee7defbfd2a5f6a38ae153e39d5253df3b2"
-    ],
-    "Assets/Art/Armory/A4/Field/A4_Coat.png": [
-      1867309,
-      "9dc8d65d92b36f18418abfe3901c4b487dc472894f057a8f18ca79269182cdde"
-    ],
-    "Assets/Art/Armory/A4/Field/A4_Coat.png.meta": [
-      3069,
-      "5851a4a291950a24fa4d9ee7d943eb7b9dbd00bbf8b170a6167871cccbb90600"
-    ],
-    "Assets/Art/Armory/A4/Field/A4_Response.png": [
-      1631644,
-      "98012be9b951aed7d6570f4e7b43173b5bb61849053f808872d79af7fa8c96af"
-    ],
-    "Assets/Art/Armory/A4/Field/A4_Response.png.meta": [
-      3069,
-      "7c0cbe833c78432ccfc5e7fde06e2308ba488a0f1c7649b75c8036ce87b503f3"
     ],
     "Assets/Art/Armory/Caldera/Caldera.fbx": [
       4667292,
@@ -64,38 +32,6 @@
       3063,
       "c9ded4ac4b8ffc1b8ccccc549a6c60126c184548b994c2fe7c995bd14f282602"
     ],
-    "Assets/Art/Armory/Caldera/Caldera_Base.png": [
-      4312339,
-      "1793431a44217bb1e8c2b29b99d86a8930cdf12bf5cbf4d70217ce2aad07848c"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_Base.png.meta": [
-      3069,
-      "1611b70688e912397440a243ea7d77d8ef8844ec7212a1dc937773c99320011a"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_E.png": [
-      17851,
-      "42749ed00c433c49d9c57ad0200eca8664a774df59c9d6118e8dc1f8132a7c98"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_E.png.meta": [
-      3069,
-      "113150b84c49e0bdd1b794c2df63b0b602e00981a122c5739616a77332915fbb"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_Metal.png": [
-      4810212,
-      "12fdca6556b075667e79da0ca225dcd57bd60c8c68037b04f04b37d462cdbd46"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_Metal.png.meta": [
-      3069,
-      "afdcea993061bee3efc31dae7613c2c980ce21ff5f28130b4dc6a789ebdaa10c"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_N.png": [
-      5056748,
-      "21c07639b1d23c3d0c51b4a8ff6605606917fe2fe2c1e4e8b0a41f580550d000"
-    ],
-    "Assets/Art/Armory/Caldera/Caldera_N.png.meta": [
-      3069,
-      "b731446cd9ddc172dfd9a522db54e336adf5588083ac3e41b64bc758ebb4ded3"
-    ],
     "Assets/Art/Armory/D8/D8.fbx": [
       3668108,
       "7313659922ff5c10366f1d719e7bae1511075a46474bb3923e825f0ed1b3ad7b"
@@ -103,22 +39,6 @@
     "Assets/Art/Armory/D8/D8.fbx.meta": [
       3063,
       "02251c201d675237aec5529faaface4f34e92020f5a4b4048585b6f0989e0118"
-    ],
-    "Assets/Art/Armory/D8/D8_Coat.png": [
-      26494215,
-      "454f0fae04554e14a12a64140112ed904726112e049e30136ed1a1bfe35c3671"
-    ],
-    "Assets/Art/Armory/D8/D8_Coat.png.meta": [
-      3069,
-      "27af10b402a12ad07f7f51ef30dd3b96c4567d2e0c68892b7ca5e5eccfffd1c7"
-    ],
-    "Assets/Art/Armory/D8/D8_Response.png": [
-      26448548,
-      "b00db382031c6483f703c5f78b0bd8208eba8e5a9aa26ccb2ee1cd2f960cf349"
-    ],
-    "Assets/Art/Armory/D8/D8_Response.png.meta": [
-      3069,
-      "10197b2d21c0ea922182861cb995e59f5eb161eaff9b85bce420221c1b0f23f7"
     ],
     "Assets/Art/Armory/D8/Field/D8.fbx": [
       698300,
@@ -128,22 +48,6 @@
       3063,
       "515a161caff63b81ec7e033b60bc486abfb3768095b08266ac501012c35df16a"
     ],
-    "Assets/Art/Armory/D8/Field/D8_Coat.png": [
-      1760264,
-      "0bf2edf91608d81e66021e73cb283c554033389b4bc4a507676668242117a4b1"
-    ],
-    "Assets/Art/Armory/D8/Field/D8_Coat.png.meta": [
-      3069,
-      "f12fda635623d5d4bfc583abfdb48e0643a5e603682b84bf78e9d28399cadd60"
-    ],
-    "Assets/Art/Armory/D8/Field/D8_Response.png": [
-      1540247,
-      "2e449b6757c961934e0ddec52d199914d9a0e2f815d2c3f431c0382a2f86cad7"
-    ],
-    "Assets/Art/Armory/D8/Field/D8_Response.png.meta": [
-      3069,
-      "535b31e73afaba10dc733ac36957fea702e225bf09c622492a37d3b69fc522c2"
-    ],
     "Assets/Art/Armory/K4/K4.fbx": [
       4548588,
       "73c9b58398f28a160f0d56f5c551b55421449612797f9b10530cc78580b40672"
@@ -151,22 +55,6 @@
     "Assets/Art/Armory/K4/K4.fbx.meta": [
       3063,
       "832bbf2f19128816c5240b65642e07681c2ed56cd2d86a776631c1d82d9bee2c"
-    ],
-    "Assets/Art/Armory/K4/K4_Coat.png": [
-      27061588,
-      "60f86b5e094105647e154ab2b50842d5c355521eb0c1b86b39721ef9c0d0c47b"
-    ],
-    "Assets/Art/Armory/K4/K4_Coat.png.meta": [
-      3069,
-      "b09208b38d557da6bbb684ac5a06648003b48685e850a70b6164c59acede1e4a"
-    ],
-    "Assets/Art/Armory/K4/K4_Response.png": [
-      29403206,
-      "3d2670401a3881753879a080b2c0640088f0b63cb1df97bb3c3191648c6e2b6c"
-    ],
-    "Assets/Art/Armory/K4/K4_Response.png.meta": [
-      3069,
-      "72b363ecca65c317be17958185c885f05ca0d4f8b91eb0129760fe1d82462842"
     ],
     "Assets/Art/Armory/L5/Field/L5.fbx": [
       211900,
@@ -176,22 +64,6 @@
       3063,
       "044949b5ab37310ba9777d2768dfa9b472f8640aea4fc7fd0189fb758fafb2bf"
     ],
-    "Assets/Art/Armory/L5/Field/L5_Coat.png": [
-      1800691,
-      "a0fc3670f6589e73bca1e088eed9e4191ab9743515aa3136623fd854055faef6"
-    ],
-    "Assets/Art/Armory/L5/Field/L5_Coat.png.meta": [
-      3069,
-      "affc4b313ec92bf4593fa9992add507cd6d9ba7ae2fe2e51251837606c91cb6e"
-    ],
-    "Assets/Art/Armory/L5/Field/L5_Response.png": [
-      1537942,
-      "d82e144c67e62750deab342289fa82794fc49805e3bac7d71b506aa2685f9605"
-    ],
-    "Assets/Art/Armory/L5/Field/L5_Response.png.meta": [
-      3069,
-      "7cc6dd80a52122406f870c4b91dfc2a132d0413baa7d732cc9139e22284e0d66"
-    ],
     "Assets/Art/Armory/L5/L5.fbx": [
       2885804,
       "065b74bcfba1d847fe474c7befcc74257bd9729d0ba3decfb36b1fed0eeb0408"
@@ -199,22 +71,6 @@
     "Assets/Art/Armory/L5/L5.fbx.meta": [
       3063,
       "57f9ac8f5561e8fbd4db390d9324aabf7729c3273393a5f6f41d474b0185bcc8"
-    ],
-    "Assets/Art/Armory/L5/L5_Coat.png": [
-      26658399,
-      "41191e1d92a7a652640d74a13844a978ad78d0ce2da741cf78b70213f8eb5cf1"
-    ],
-    "Assets/Art/Armory/L5/L5_Coat.png.meta": [
-      3069,
-      "7fe223d0b0df4946165cda0c315440bbc2be48db2fe91c49af7d544ed1c46787"
-    ],
-    "Assets/Art/Armory/L5/L5_Response.png": [
-      25179233,
-      "8690a78ab7ab69392dddf725c905831a9730589cda5b21aaa0395525c9c93bfc"
-    ],
-    "Assets/Art/Armory/L5/L5_Response.png.meta": [
-      3069,
-      "8f9485feb305b866524149691b0d67c5cf00f116be27d4d64702aec2495988ee"
     ],
     "Assets/Art/Armory/Magnet/Magnet.fbx": [
       3201500,
@@ -224,38 +80,6 @@
       3063,
       "3a003b3423996c0b60907e6d26d10a55727df1e1f4d0a27a3ddf3912cc8bb004"
     ],
-    "Assets/Art/Armory/Magnet/Magnet_Base.png": [
-      3665504,
-      "ec1398c7be9140516e0abac022f59fd0e401b0de5ecc787aebc489f2a854c4b6"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_Base.png.meta": [
-      3069,
-      "27bf7f4516053dd842c83b14317ddf76ff9b689dae0bef9ce4b8764a13a4e34c"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_E.png": [
-      17852,
-      "0b498551e7d3e4e3e9d6d0ead42202bd97a33a9cb89362b24fb7a7cfe66a22a1"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_E.png.meta": [
-      3069,
-      "e638a27ab3c3e0db1d9e5f16f33d5f107a6e8294f3d21aec4e7bce72632d29e9"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_Metal.png": [
-      3976305,
-      "0321b21e583b52643b51569fefcae7f82d0b7c5c2278e9c78bd69379fe91b55e"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_Metal.png.meta": [
-      3069,
-      "3720e600bdea123bc6e4cd7972d34b67e6b327bda89c98e6981cc7292d22928f"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_N.png": [
-      4239272,
-      "7960dd59cb451e7be7aa4eafcb5ae3e79dbed85643a67b5f2261286cbecc6e0f"
-    ],
-    "Assets/Art/Armory/Magnet/Magnet_N.png.meta": [
-      3069,
-      "8b97580cd34c3840543863f6e7b6a819dc5c8b6201957f582e0d1a1bdcd2060b"
-    ],
     "Assets/Art/Armory/PrismV2.fbx": [
       4026524,
       "ae1b9dd44fc24568fcc67e03c5d0f4881051766be209c78f627cacb5c97390b3"
@@ -263,38 +87,6 @@
     "Assets/Art/Armory/PrismV2.fbx.meta": [
       3063,
       "c0e8552ba316453f15c807e58fd5301618d7380cea90ddc4803784f652747fe4"
-    ],
-    "Assets/Art/Armory/Prism_Base.png": [
-      4219898,
-      "c169808614a087d522512d86077ddfc9eb532a5fca2747e8ae191b6e36cf0a76"
-    ],
-    "Assets/Art/Armory/Prism_Base.png.meta": [
-      3069,
-      "938cf9212cbf4ffcdd0759463c4398f2c3390e872e14547ef6e24f16791649a8"
-    ],
-    "Assets/Art/Armory/Prism_E.png": [
-      17851,
-      "b6150b006042889692d5c00f843e29e9ed3a8396133f90878a2e527bfa2ff9fd"
-    ],
-    "Assets/Art/Armory/Prism_E.png.meta": [
-      3069,
-      "94e689acdd5a820185d71f7586933243052cc0f1532896f8607b776a3190ac95"
-    ],
-    "Assets/Art/Armory/Prism_Metal.png": [
-      4718053,
-      "ad1a7d3896fadb3daa0add58e329f60b10e476a25f2c44705ca32825fddb82f5"
-    ],
-    "Assets/Art/Armory/Prism_Metal.png.meta": [
-      3069,
-      "6ee6ad4e10a44d685ec0ed7073793d66f3efc743f824914d2a08261f0886751e"
-    ],
-    "Assets/Art/Armory/Prism_N.png": [
-      4807791,
-      "2c74c9bf9dcd8c723a4b79bea1b4bd9dd44329bd461a35c7cb1474ff98bc39bf"
-    ],
-    "Assets/Art/Armory/Prism_N.png.meta": [
-      3069,
-      "ce13a755ae2939510972a35fc6504a0b3ca07ee9d481c0f2c621f08019d6df2c"
     ],
     "Assets/Art/Armory/R8/R8.fbx": [
       1720780,
@@ -311,22 +103,6 @@
     "Assets/Art/Armory/R8/R8Flight.fbx.meta": [
       3063,
       "1aaf097a31594249f22655b648d4ebd417400bc3fcc452b0c4bc842f7c4f8842"
-    ],
-    "Assets/Art/Armory/R8/R8_Coat.png": [
-      5705273,
-      "4aad35332fc49aa2e378f58fb8a913e4c653420684709801a8e5f5b408110d3a"
-    ],
-    "Assets/Art/Armory/R8/R8_Coat.png.meta": [
-      3069,
-      "eac0a7b32b73e5873aa8ecda02bd8a7d24cf971463b47016d6a05ad822e8d921"
-    ],
-    "Assets/Art/Armory/R8/R8_Response.png": [
-      5690851,
-      "70bb5cc3700577ce22673a46d6192b1e922266ad4b2a1a988d4a64d28363b96f"
-    ],
-    "Assets/Art/Armory/R8/R8_Response.png.meta": [
-      3069,
-      "03ca27f0909da6ae2bee5b559a33940f4f1c011b8f2b31dc50a6fd2f68e86315"
     ],
     "Assets/Art/Armory/Resources/OperatorGrip.fbx": [
       1563004,
@@ -352,62 +128,6 @@
       3063,
       "d1f680f6a67788642f9292d38549982c638688ae64447a8a914c9beb1f710328"
     ],
-    "Assets/Art/Armory/T6/T6_Caustic.png": [
-      1275005,
-      "820d1e6d567ba98b5e7f36f04ea16c3f1fb3bf7a366210515337d81d01b83293"
-    ],
-    "Assets/Art/Armory/T6/T6_Caustic.png.meta": [
-      3069,
-      "175d019a53dcd68e210c110dd891c3b5c21b189b383c245a5d8577f64034c21b"
-    ],
-    "Assets/Art/Armory/T6/T6_Coat.png": [
-      25655570,
-      "ff7de93f8f5688d3a30c43d72a79b0703634358568568a41d58678cce6943bb5"
-    ],
-    "Assets/Art/Armory/T6/T6_Coat.png.meta": [
-      3069,
-      "3b0ab78de327c1cc92fb90b498e591aadf1af16c08c7d5da4890c61e7cf937a3"
-    ],
-    "Assets/Art/Armory/T6/T6_Response.png": [
-      25701333,
-      "981859cd1cfff15043b3504f35a79633fb369feffe3bed5bb05b8b4c97955ac0"
-    ],
-    "Assets/Art/Armory/T6/T6_Response.png.meta": [
-      3069,
-      "662fcfa3f40d4cd5d4465bb37c8eca423e254611c867e8e1792319aecf875c6a"
-    ],
-    "Assets/Art/Atelier/Baked.png": [
-      13994537,
-      "a4122f5aceca12c484c3fa4989474bdee9bc268306a2d652105dfc84a143f970"
-    ],
-    "Assets/Art/Atelier/Baked.png.meta": [
-      3069,
-      "410d6c523bbb1a6d90ac3d66d3fd496a86c2b6b14620e5eb63d3d14de33e2809"
-    ],
-    "Assets/Art/Atelier/Foam.png": [
-      3716970,
-      "c54bc7c19ecc118e90dd2796df0059f2fab85d568c70f5d812455a1f33b7eed8"
-    ],
-    "Assets/Art/Atelier/Foam.png.meta": [
-      3069,
-      "5f132b663913f403dccab3bf12b90058192dd2ff7e06b869da19b0b00cc06be1"
-    ],
-    "Assets/Art/Atelier/HeliosOperations.png": [
-      8018570,
-      "a58e15c6bcf998025b1c1d3f6611a11347649e5653a1238d8224f42e070ad7b6"
-    ],
-    "Assets/Art/Atelier/HeliosOperations.png.meta": [
-      3069,
-      "1e6a4e4bee9e7ab507d070eb9503728cc5466a5470839d2a9d45796c8f899280"
-    ],
-    "Assets/Art/Atelier/Herringbone.png": [
-      3831257,
-      "70aaabb253e1672c7e692b4d9be1094815a65e7b08c36a5d2de6054e246661c8"
-    ],
-    "Assets/Art/Atelier/Herringbone.png.meta": [
-      3069,
-      "9d53023bd0ab523cdc09fa5dfa839d56407a2da0eae26eb4cfcd6048e448d60d"
-    ],
     "Assets/Art/Atelier/Inspection.fbx": [
       25368172,
       "b090609e4b07632e3f90d99dc04f2bf3f65dc50c71fb8f094f77cdbbe1f6c171"
@@ -415,30 +135,6 @@
     "Assets/Art/Atelier/Inspection.fbx.meta": [
       3063,
       "516fe2c8e87b51d0093cdf49fea0eb58845f86a9dc79017ba42f6c4e683b8808"
-    ],
-    "Assets/Art/Atelier/MareOperations.png": [
-      7215122,
-      "c85bec38a21d3f8ea3b97a3f49d6593c65be8012c7093d0406619b54b3d452c6"
-    ],
-    "Assets/Art/Atelier/MareOperations.png.meta": [
-      3069,
-      "502b057ecc135fa00868cfc8d037776682a7520a4eb76715c3b5be177fe57ce6"
-    ],
-    "Assets/Art/Atelier/RecoveryOperations.png": [
-      6603992,
-      "c86c8366e66128b861600e1798934e6cc58883e1b5552ae28e5cfc956a4031c3"
-    ],
-    "Assets/Art/Atelier/RecoveryOperations.png.meta": [
-      3069,
-      "32343ea9e0a492cbbd8dcbbd6671856173a396f22113e06aa67d0ef8694ed7b1"
-    ],
-    "Assets/Art/Atelier/Sheared.png": [
-      13604206,
-      "375c5eae9d1445f5666ce7843ae3780e40ac08700f0652074a151babe305f4fd"
-    ],
-    "Assets/Art/Atelier/Sheared.png.meta": [
-      3069,
-      "a113fd54addba3bcc1c7843cff549ee752855131cf23fbe091c5e877251db598"
     ],
     "Assets/Art/Bathyal/Accumulator.asset": [
       6905,
@@ -456,22 +152,6 @@
       3063,
       "a79c021814336f35d1d3ef7a30b27abbdfd3811dba8677c00d78eaa693c8bce3"
     ],
-    "Assets/Art/Bathyal/BathyalWater.png": [
-      2033853,
-      "704343201867a0c77a9948ebf2a5e75f7ba406ff9511f82270b1e5fdf30e3efe"
-    ],
-    "Assets/Art/Bathyal/BathyalWater.png.meta": [
-      3069,
-      "d15735095e67fb408f9e86e21297330499ab795a6865e434c09cda2d80d13023"
-    ],
-    "Assets/Art/Bathyal/Bearing.png": [
-      762732,
-      "d55cdcb4abb9c1a85d12d7c166354cd08607a7d6290e600a67df3557f43b999e"
-    ],
-    "Assets/Art/Bathyal/Bearing.png.meta": [
-      3069,
-      "8085c91f05205a8db8053ea3c7d97d8490835d798d37657eba1f2a829c917eea"
-    ],
     "Assets/Art/Bathyal/BellShell.asset": [
       9588,
       "06a19dab5edbd74a949efcb8319b48e1ee182d37f7d943be95704681dca567cc"
@@ -479,46 +159,6 @@
     "Assets/Art/Bathyal/BellShell.asset.meta": [
       188,
       "c2c41ae573a95c73391b97aa151abe3a697f5efa41fe731ce28aff1b4af38724"
-    ],
-    "Assets/Art/Bathyal/Bristle.png": [
-      10167682,
-      "c1dcde4b9b4eed6de9436fd154b2c734f8878adf87fdbcf4c8aba8ae5a9b6859"
-    ],
-    "Assets/Art/Bathyal/Bristle.png.meta": [
-      3069,
-      "ada394c4b66eb0f69ef84e1d9e4a67c135e6967427fb98c4641554e3bd5df5bc"
-    ],
-    "Assets/Art/Bathyal/Current.png": [
-      1944658,
-      "3a2ebcb931a5a6f1e42c36a7e4c896170a382b8db336098984c012d413a94671"
-    ],
-    "Assets/Art/Bathyal/Current.png.meta": [
-      3069,
-      "ea2884d52a1fda682fb9ed5edcd427d2fae91e4a6733fe0c165050234cb00b64"
-    ],
-    "Assets/Art/Bathyal/Film.png": [
-      1412093,
-      "2fd2f7a3beff88c029f30c9924fa1697a548fac06e58203a563b2a64e8cdef0c"
-    ],
-    "Assets/Art/Bathyal/Film.png.meta": [
-      3069,
-      "de2f4b08a885a6d78d52f804459333a4bbb92b3b1f1a80ae4ef12087f7e5b96d"
-    ],
-    "Assets/Art/Bathyal/Granules.png": [
-      10476476,
-      "4bf4707410cc173b15ccdd87d0b46e4cd4ff27fe925c5ddbab19f980a028f460"
-    ],
-    "Assets/Art/Bathyal/Granules.png.meta": [
-      3069,
-      "02a5ee8632b77169609de0779fca511361f06c372f14773f1771540b1ec2a2e6"
-    ],
-    "Assets/Art/Bathyal/Grip.png": [
-      2383066,
-      "2d38f566d7c3e0038fbde37f5f9d7a7f6012d1b3e8f472a1bd1599f0fe10a784"
-    ],
-    "Assets/Art/Bathyal/Grip.png.meta": [
-      3069,
-      "fa2ea213cb04ebeefaac13b6c03fd5607317d032f1c0225cfb2313ea740e4588"
     ],
     "Assets/Art/Bathyal/Irradiance.asset": [
       26133258,
@@ -576,14 +216,6 @@
       3063,
       "cca618821787034f100075cf52aa7d826b916649bec235e3ae7b7847f7d6d038"
     ],
-    "Assets/Art/Cinder/CinderBase.png": [
-      5742406,
-      "597b8d5f36490afed9207131e6148d31c21243284148068480f3813891ea6329"
-    ],
-    "Assets/Art/Cinder/CinderBase.png.meta": [
-      3069,
-      "bb930d7dc2ad675d937ad628ea6d4f30adb8df61d06ac4a99671292eeb0a163a"
-    ],
     "Assets/Art/Cinder/CinderBody.fbx": [
       995388,
       "ce9d14c9d8a774ad6c72ad8e1160856ccf97807262e7d0e676af12b586d4548b"
@@ -591,22 +223,6 @@
     "Assets/Art/Cinder/CinderBody.fbx.meta": [
       3063,
       "a2c82b7f632d9074212361667964aea434b46c478e03cc705373f2b207332de6"
-    ],
-    "Assets/Art/Cinder/CinderMatter.png": [
-      6167737,
-      "a5329e30f352157ec3980405f242e1ee7bce94c2f236f95efd43ee11c674319c"
-    ],
-    "Assets/Art/Cinder/CinderMatter.png.meta": [
-      3069,
-      "182902a962b7c8485c659c801d1f1036e4097426aecf45f2db470cdead19f1dd"
-    ],
-    "Assets/Art/Cinder/CinderNormal.png": [
-      5767160,
-      "6c97fd817889bfe1e06b7a24f1a0da3374d93d65883425b0373f4fc3141e5a85"
-    ],
-    "Assets/Art/Cinder/CinderNormal.png.meta": [
-      3069,
-      "b670b06bbce832a9c98c429a3552663c299a5db3ebec74edd9b42b43184289ac"
     ],
     "Assets/Art/Forge/ForgeBunker.fbx": [
       607852,
@@ -2120,622 +1736,6 @@
       3063,
       "3afbd5324ebca1c408b09aefa3c5cbcd08bde2b07ecc4c501b863a49b3a7fa55"
     ],
-    "Assets/Art/Foundry/Surfaces/FND_Amber_BaseColor.png": [
-      1222413,
-      "47ca24476867d73f8acea706b9622bd0ac9b8cf41844ceb493aa346514955ff9"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Amber_BaseColor.png.meta": [
-      3069,
-      "c37059be056959f8e75d7081e76fe90f716f63bbf5fa765bd7a4c76c04ce4430"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Amber_MetallicGloss.png": [
-      1172596,
-      "4304ee0f3472e197b0c9d348cad49a0fc15ba64400d2fadfac9f478ea8f17010"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Amber_MetallicGloss.png.meta": [
-      3069,
-      "f6fa66684bf4049aeb406e7b82e180c6e50bfb80da277bdb0abde99f8cbcb962"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_BaseColor.png": [
-      1387360,
-      "a3f441f28b2f284d5f0db20ce130417526caf683b7a9731ab9b58d34a267ebe9"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_BaseColor.png.meta": [
-      3069,
-      "d92a8c40e3705a032a23b18b8b3f6ab254ffa7dd99e832208a1af9a72d15bdae"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_MetallicGloss.png": [
-      3059312,
-      "d81986067cd7ab1ac70f72503fae0ad07a98a10a1e361c58c61fdefa7b55905f"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_MetallicGloss.png.meta": [
-      3069,
-      "755e739c149f733fedd61e9ffde149dd3eea3b72a6535500d6c1cd951f258785"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_Normal.png": [
-      1208110,
-      "f893ccb9cbfa74b0f7ee26cbd3487e01e3c4ccf1e6260caccfada5c1ba40258a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ash_Normal.png.meta": [
-      3069,
-      "2bd793f99eb066e0bba5f9251c649229dcd295043a52fdaac922eb5f171ea76c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_BaseColor.png": [
-      1715834,
-      "57d9b7c2df8cfb247b9a39fb7e3245ab510b8e2247e2b4db362597bb6f46a426"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_BaseColor.png.meta": [
-      3069,
-      "bbc7c2aaf2ae198d5d4a8288e70017ac72bf74bcf31250b3227642b8a9e41579"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_MetallicGloss.png": [
-      1224008,
-      "e719c0c59c3bc31c008591b70dc37dd1e708ac96ed31c017d37955ac2d5be29c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_MetallicGloss.png.meta": [
-      3069,
-      "fa53a6c78ad0134d9b34629340e93432cc146d233f96983214d96eee85e69a6b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_Normal.png": [
-      2624461,
-      "b336e691f9e5ff38cc6d0f18b329e0739a72b02d61b741e96a27b4b4756aafc2"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Basalt_Normal.png.meta": [
-      3069,
-      "b081321fcd5a0d5b7e145ff8c3e24c48bdfd56af61be1166a7e732e7f279f8b8"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_BaseColor.png": [
-      1552403,
-      "6cd6f62a30c79576d849bf2dc47a9592984eaea26be18798e8fcc5b985b7bff3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_BaseColor.png.meta": [
-      3069,
-      "7a95f3dd915aba3969c8035d432c05abf27cbe55d58ba2ef78478ee9246a0eda"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_MetallicGloss.png": [
-      2834077,
-      "a2cf33a768967deae3cb6c637c42aa5a1f3b1a438c3370c6ecf82230e93b1237"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_MetallicGloss.png.meta": [
-      3069,
-      "88a14639bece26b7091197d41b865bf77534d353b6764b419b41b4e13ba005ac"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_Normal.png": [
-      1449184,
-      "00e92d06fcf249373db3e577df2dcb0c19b4871e8d902c2bced30921ced32374"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Brine_Normal.png.meta": [
-      3069,
-      "26e8b8cf38300ce37ed4172e11686739187153078666972c3b48b46773038b94"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_BaseColor.png": [
-      1058602,
-      "ee04336b3d461a4c06960e1637d5bf3461563ff9f4e47a7e4a66c8db0a9175f6"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_BaseColor.png.meta": [
-      3069,
-      "5a68feb43fabd8762ec575c2c6ca13c68c1aa7a44bb30732f85dd70efa0cb514"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_MetallicGloss.png": [
-      3031575,
-      "b9b5d7c2d3b90a8e44ec42ae9b9f18e63f1c4926fa6c80432e33204775782fc3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_MetallicGloss.png.meta": [
-      3069,
-      "d95e49fbc8d54d48b8ace13a983fa78a8400f8bc2b650171ffec10b8af29cc10"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_Normal.png": [
-      1190026,
-      "3ee82f3a81d5c5a03977face83b1b8d9e1933b5f06044dc925b290e2799b7cc8"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Carbon_Normal.png.meta": [
-      3069,
-      "7afeac612ac1911e1f7264a923bd4d714d1cfcdd39aaf23b0b0f1d5bdbbc99e8"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_BaseColor.png": [
-      1337289,
-      "3e58f7ed9632009757ab930c0e2c962260df6e89c82781b738f0a0793aa0ab26"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_BaseColor.png.meta": [
-      3069,
-      "825b8f546b6009f61fcb0b6defa08f37156ee8edb2c9c911a8b73cf4b6b815fc"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_MetallicGloss.png": [
-      1637302,
-      "a7631d07f6463d3ca8cfabb0c17cf7d4aa92db0ff03742d7e26f09d2c170e291"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_MetallicGloss.png.meta": [
-      3069,
-      "394a313b4e871488a0cca67532a41f2606795855fb0c77cc01f60c8e854938df"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_Normal.png": [
-      1068259,
-      "c4285b7af0cde023cceef05321441da96a54f81d18ff4dee7e75a276412435d2"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Chalk_Normal.png.meta": [
-      3069,
-      "52848fe3f674c4ff3a757cc6622300d1d07e09d82af2678ea6c4e9826713da9f"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_BaseColor.png": [
-      1661814,
-      "02bffe03d74ec8837924d90cb1bce3b45f1762aecce98ca602af7467e3b28df3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_BaseColor.png.meta": [
-      3069,
-      "ce5699bcd466bc47fd13454ae19f0e12dde401d1199066d2e19c802e8017377c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_MetallicGloss.png": [
-      2814206,
-      "818f579fc59c4a3f46d7b5b6b505dcc492fddcd0d7cbe9bed00a3cc5878a2fc3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_MetallicGloss.png.meta": [
-      3069,
-      "0e05f92c9b6cd3932a3fb839cac9d9114099b56760947cbe1499d6d97ef0fc42"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_Normal.png": [
-      1444859,
-      "28cb519340c856619042448e369273f925b42bad67db0bb83065fad12ec115e6"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Cinder_Normal.png.meta": [
-      3069,
-      "8d561d6a82c3912289b5bdf137731e5802f28492435d9661569ce80f9330185f"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Coating_Normal.png": [
-      731710,
-      "d811e01f883c805123455921cd92b3202fbff6adf66d4a103f78ffefe68bfb37"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Coating_Normal.png.meta": [
-      3069,
-      "6accc1aba183b739005d24354f7bf0936e94ac8139ad63e89c7e9fb26017ad9d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_BaseColor.png": [
-      1580595,
-      "fa2c279ccc3190dfcba6a27fb60e78ba45dea748a134e51ed6ede5c51c9625c3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_BaseColor.png.meta": [
-      3069,
-      "14a9ac1b31b3638b8193a3bb180d0353b2e8b34c07365add1bb0a2afbd0ea39d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_MetallicGloss.png": [
-      3454767,
-      "3456581e8828cdd4f0ffb5f9df142205f32266a15b7e3ad866875890fdc2b554"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_MetallicGloss.png.meta": [
-      3069,
-      "8174ae8f35db2f3c8f852a592259746ad6376bb17cc27c90804b9c364fdebbdd"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_Normal.png": [
-      1133708,
-      "ad08a9f0d513432706f6bc86bc8313d0e721cb300864eb739fc0340ded177f65"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Copper_Normal.png.meta": [
-      3069,
-      "35b07b34439fd36f822eb5403e7b88c608c9ba93f4f2f8b33a0049ee328a560c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_BaseColor.png": [
-      1195780,
-      "7dfcc9886e371c16e2ab97472769e32e32060533a26661078546c44c97c8d8fe"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_BaseColor.png.meta": [
-      3069,
-      "5705e4d1c4c1b2dde44413acc691191cce9c90761a169ed0f5d16d4878b400b4"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_MetallicGloss.png": [
-      2399602,
-      "b680b1d78c9e97c7bf732174171258bb4f901d86b067b84f292362d8457570b9"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_MetallicGloss.png.meta": [
-      3069,
-      "b83104010e6d3ecf4299fae4901ca2d11147e548b58b65f144833a5c28068673"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_Normal.png": [
-      474819,
-      "1e43a00cb6851ed4c407889be0297c2398a8f134552f4ab4212ae5523097188c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_CryoGlass_Normal.png.meta": [
-      3069,
-      "30514be365d9972c1a6c9b3b3ebd8dafccaeda9e63ba50f571ac3584f36db7fa"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_BaseColor.png": [
-      1146857,
-      "0964ff12326c30521a91b566e93b9894cf7f05c9207cb253190d54c6dab94e97"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_BaseColor.png.meta": [
-      3069,
-      "2d95c7cb535398c1c3b98d489c6a63024344fb4ffe8e5321b576b2bf9c20030b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_MetallicGloss.png": [
-      3061754,
-      "c3e9e1275c8af6f015e38d9eb31da857927ea08755f1e6d7e3c973068108cc7a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_MetallicGloss.png.meta": [
-      3069,
-      "84348733434f19ec546afdc98db6a69b177ae650b488e3fcb5685a29e15482d0"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_Normal.png": [
-      1044045,
-      "678af66c1ecbae10cbb14c514755d6ce29a6719bdbd3b0a69091ba1451665db3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_DeckPlate_Normal.png.meta": [
-      3069,
-      "ffdc1ec467b403a8cbe4ff1c1d34d7c00b1249536637e0d4cae5756252119ff2"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_BaseColor.png": [
-      1333931,
-      "e501c964a8ca80cc00b13a613ab8bdf659e067c823080bcc16529a496faced32"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_BaseColor.png.meta": [
-      3069,
-      "75ef3f34a1c2bb96e96fb1683c9e5b9301d0edb1d918a583c51014b18b4d00bf"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_MetallicGloss.png": [
-      3035988,
-      "9cf32eeefcf85d35b948cd06489f9e567ab7ac71d71a12e2bd43361157bc70f2"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_MetallicGloss.png.meta": [
-      3069,
-      "892f4b12f50f0d7548684104b723685025395884f6a68d8b857c279b8f214574"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_Normal.png": [
-      1224409,
-      "4a42da25f85a8a64c1d6641d3a9f27ffdc8912d30bb55ff936f6517898cb9466"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ember_Normal.png.meta": [
-      3069,
-      "84a0098060a05fa24bfaba2a29c1f2dbda3983c9768f7c9f763f42168c138111"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Enamel_BaseColor.png": [
-      1301275,
-      "609b0167c93b3740932a6fe0cf7e93f9fbcb0687f4c090363472945fb257f03b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Enamel_BaseColor.png.meta": [
-      3069,
-      "56a1d56f630fcb926dafcbcaf638712dc5f343d1da6388243f2b578be3861c34"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Enamel_MetallicGloss.png": [
-      1173934,
-      "17491713e2b27370f40b7477c987cf23814e93f6bfe50dadb40c1913e8c925af"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Enamel_MetallicGloss.png.meta": [
-      3069,
-      "aad90797f18e4c32e87c7aac5c77a477e010be29fa8a4109beace13bd3fdd4cb"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_F17Textile.png": [
-      251872,
-      "8f004e651572bd28e04af28adc5f8b912abe8b9fcb0bb66edd778651aee5221a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_F17Textile.png.meta": [
-      3058,
-      "dbec783188430108707ffd8e2869de7253a9c344cddf53a30c6963d092184439"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_BaseColor.png": [
-      1061037,
-      "f22395d411da63b4ce0fba8c3e4baa8bcb889349637131252fbc622bfd3f81ee"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_BaseColor.png.meta": [
-      3069,
-      "90cde4be30dc134770799c17447fa429bd03ee66bbd17de233c7d8a257464b21"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_MetallicGloss.png": [
-      2945651,
-      "c4da2a2dfda8b680775891b7cea8d233057fcf23216d2495dcb337f5fb149958"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_MetallicGloss.png.meta": [
-      3069,
-      "2397eeae6d85b8e723011dda50d98bdd0ccc56a9c7069e489cd0bb13fb009928"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_Normal.png": [
-      1180259,
-      "744f4e7b416130db4a4de185f20956a6fba30200f70bfbb617bea75bc8a3fc11"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Forge_Normal.png.meta": [
-      3069,
-      "2fce4c700d2617d14414aff9aee4c7fb7e90af575b3d78b47ad7f9698a215aad"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Gunmetal_BaseColor.png": [
-      1040199,
-      "e811462d0516d331dff67aca1a71c90f4cf666bb97e0b4463c824c81565219f7"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Gunmetal_BaseColor.png.meta": [
-      3069,
-      "b1f02e1ded3bf8b2d4eedfca75afb8fd605a838c8d07518f0e361f45a9d0b536"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Gunmetal_MetallicGloss.png": [
-      1152766,
-      "e50ae3d7e10e52ecd8402659c5059804db10b8fc7eb3a3f35e7f4a6e3d18272a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Gunmetal_MetallicGloss.png.meta": [
-      3069,
-      "2559d962edaeb33934a92c572690018c764ab9a65900048399471a7115c02896"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_ImpactFines.png": [
-      2749317,
-      "da3767991b5a89ac2e59a1cc124c886818faa9d1f7d3b2f58dd89f604cdb9218"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_ImpactFines.png.meta": [
-      3069,
-      "27ab77512ed5a5242143a400e6e83badd7504cecc6def021f7e5be4c1c354710"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Lens_BaseColor.png": [
-      702602,
-      "de92d62842a79a00db2234829f70086b6ff90f7e2b4828ffcfd699c8cec84211"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Lens_BaseColor.png.meta": [
-      3069,
-      "7ee8d4bffc1d50be0f8dd684cd61c06ae52b78599fbf3a1ff68f093bb72b99af"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Lens_MetallicGloss.png": [
-      1167205,
-      "81c0eafe92cb8b1f541a2e200761d130dbd945fe7876af6538bf3ab9e41dd7e8"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Lens_MetallicGloss.png.meta": [
-      3069,
-      "b38bc1d0ac162265a5810a369e7d06fb58f2e562166a6f5d6d7f4187e847113c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Milled_Normal.png": [
-      692145,
-      "955f302d63cd114e6eb2c5c75da233cc892327f5f17681be5fbf910d1cdc0660"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Milled_Normal.png.meta": [
-      3069,
-      "cbb2f66e1b870965fbcb028f21e4432b80fd721527cd02952c9d4d17c1e47cf1"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Navy_BaseColor.png": [
-      971013,
-      "f9ef7b2d0cd13a45bceeb435043be76f50a572419d33bad67c0e6bc5005c6e97"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Navy_BaseColor.png.meta": [
-      3069,
-      "43ce637472dfc0631bc9868d0e0d16bdaf93767f8341f4a48bcb0591926804b6"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Navy_MetallicGloss.png": [
-      1168499,
-      "35877312ea89766fa545df59cef238eedcf47f3292d5a3bc6ecc580e770abf3e"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Navy_MetallicGloss.png.meta": [
-      3069,
-      "8bac4b7b5e4e8690dd2218dc7552c32526c0aa058f7ba2ec6b6aefcb0738b4f5"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_BaseColor.png": [
-      1297929,
-      "8640e6a66d93e7931084074e288578b6ed5f3f2f3ddd9da1d464b399adad2dc7"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_BaseColor.png.meta": [
-      3069,
-      "00d6a409cc3f80ebf3a0beb9225399139f049eef769ddfe492027ce759b8fe94"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_MetallicGloss.png": [
-      2982551,
-      "f802aa3d5514abf69fceb8c963d8a926b938ae17c7e0b52969837b4b3020ab86"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_MetallicGloss.png.meta": [
-      3069,
-      "bde1afa31be692fe9ca012ba51ac1e5a30e0c4a0aa627bfb1a1e06e60f11609a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_Normal.png": [
-      1082925,
-      "a5aeb8c50aaeae8fe43ce56bd69ec2bbb15ede2da3196cbeecfb5dd8808908fe"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Nickel_Normal.png.meta": [
-      3069,
-      "e67b9e0e63530533e5c0490b97a4f5d15a381e84af5c8ef4a153351645dc3e3d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_BaseColor.png": [
-      1417437,
-      "12d90e28a8daa522a95595a608f125c2f57c442ed7c334e5a7ca6390a3c256e7"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_BaseColor.png.meta": [
-      3069,
-      "a0f49f08607b7f1ff44b512b0ffee6a32e3cadba02d29271a685f1f0c74a4419"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_MetallicGloss.png": [
-      2989772,
-      "c9ff3ef20817a57e8dfd7c8787efe5bd56af92fac0687fb41a92848bbccefc72"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_MetallicGloss.png.meta": [
-      3069,
-      "62f8301e876d59ce09210034c9d588c0b109ee64b88517ae6b3ca521b3db4c0b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_Normal.png": [
-      1184439,
-      "e3ca74dee1b3fd3ee42d670cef4d79d3c1143a5bb908f29a42e56a9729011822"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Ochre_Normal.png.meta": [
-      3069,
-      "62b2f2fa5c31d0ffb145bcdfeec4c1430544d8a8fdfb0459f20e1d81046f230b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_BaseColor.png": [
-      1225114,
-      "6a199acd43f9984e1fe9545fa2481b12a5f23a8151e8a47e3d73c07e599e905e"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_BaseColor.png.meta": [
-      3069,
-      "8f8e58935331b4532176b73aea3d490f1f254277ef127b038c970ba298330c24"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_MetallicGloss.png": [
-      1576874,
-      "06147ec872a258e1c66d023eb3bb8a2119d2016055fecf2e5591c8d96ad3b5d0"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_MetallicGloss.png.meta": [
-      3069,
-      "46c5a2e7d10fd176725326cbd4cdc34f9bd2d34bca023e4d29f468902c966f13"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_Normal.png": [
-      1052472,
-      "48a86b0c80f7fd26ff4004544cbc55025966b51655d5b0d609b7f9e8c5eda994"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Oxide_Normal.png.meta": [
-      3069,
-      "02a9dc9635facf704492ef4b9765e6e3c0b61ea18fa9c5f42e926be9cfa0edd1"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_BaseColor.png": [
-      1031310,
-      "090e64402c3fc039af653dfbe6088f0d20db87204b2959b2e4f5cdfdceae07ec"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_BaseColor.png.meta": [
-      3069,
-      "162fce62fa40039a073f8a3f80c1bca94734f0833b6244cad771efa5ab388dbe"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_MetallicGloss.png": [
-      1563514,
-      "c932aacf89f92fde1d346b717ca7c1a01d4dad9580dfeda596d6a21091b6df9c"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_MetallicGloss.png.meta": [
-      3069,
-      "8517c54edc8b02e47a2c526c3df248f8da10da69c07ff1e8540ec9313cfe1008"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_Normal.png": [
-      1027072,
-      "44a447fddc908e75c74f0654934a50bdb5e17cbc86b9e31bc457da96957631c8"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Patina_Normal.png.meta": [
-      3069,
-      "e5549a446f14ac7c032e24304ea77168449daa17799d8e92bee83c940476e99a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_BaseColor.png": [
-      1704017,
-      "bc22807431f4e422bdd1180aea45f2b3baf8cf3593027dc10d2a7b82a88fa4d9"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_BaseColor.png.meta": [
-      3069,
-      "f8e2a3b715bc460e8e7e912b152f7ae4f2519072c09b305791b7ae86a9d96897"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_MetallicGloss.png": [
-      1078938,
-      "e75bd5aa7da0440a601b65723a88f7f70ce854de30fe1a99755de64fd3ceb356"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_MetallicGloss.png.meta": [
-      3069,
-      "1c62773deb462be79b4c8a7884fb3aa35439dc375c61f7262d9e70d733c3d41e"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_Normal.png": [
-      2565584,
-      "d474c65dc6217f3d22d7412b518026128ec4072913cff0e7227bd8c4534c5e12"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Regolith_Normal.png.meta": [
-      3069,
-      "911c6ba36ee69f6798c56ed480152d1b6d2731f289efd45a2714404e69620246"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_BaseColor.png": [
-      1246760,
-      "ca69bcc1947d0fa07707c4858776e7ef71490494623f680e009f5be33dcd7dac"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_BaseColor.png.meta": [
-      3069,
-      "c35279949c14bfce8389e2e8262d25bf5c061e5db397009d0acfea2c1b0d7908"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_MetallicGloss.png": [
-      2572507,
-      "7788097c6954291aaa8b2a2a1a1ac464c6e99d55faad6d87d5a393d18c94075a"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_MetallicGloss.png.meta": [
-      3069,
-      "5188858195824fba139b7341c4e9296fcde1e85d2c0149d1a5f36727f938c83e"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_Normal.png": [
-      1118021,
-      "8a8cf28e5579f8f3e50b6ac6473531a134ac81061a3fc31027626636db90b335"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Rime_Normal.png.meta": [
-      3069,
-      "ec50cb259681508c74be5fea1e10664bc68d67f003a05d24c9fa63f8508fea68"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_BaseColor.png": [
-      783595,
-      "2a8b160156564830e05153921e5a474170d93806bfa1b25da0f7c1754165721d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_BaseColor.png.meta": [
-      3069,
-      "23e927854ba36d131fa8ef8867bc62861bc1ba66a6e54eb169c6919ce433c228"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_MetallicGloss.png": [
-      2955550,
-      "2fce2cc34f7abd5694da09cff9f49f14c1d8500f372e11e87149eb4ca9a5e6ff"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_MetallicGloss.png.meta": [
-      3069,
-      "53b5551b9581a7dc61c3aeba4803468db805faf51ea5fe195f3aea3b5b31f5d5"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_Normal.png": [
-      973560,
-      "0b5535fc8bc3c5418fa1052b030c8989454cccaf18de2ff9cd103a6b59e68f94"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Seal_Normal.png.meta": [
-      3069,
-      "e5aec6dca302ab5003cff30a77b4d43d8d396785c0b9ed7559cc2e6a6f061358"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_BaseColor.png": [
-      1604263,
-      "f7e5c2d2080a4f906abd48ce3cf2b7c7d3f18c355f29f65dc6f3c49bd48224bf"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_BaseColor.png.meta": [
-      3069,
-      "5d9207196cf29eb0e8823825fb1ede4a0f0a8dd95faee87ded4d3e56a176645d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_MetallicGloss.png": [
-      2481827,
-      "7f40878258f36959b8cad67c9af2dd79dcda930b1782334fd7139dbf0fa44725"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_MetallicGloss.png.meta": [
-      3069,
-      "5357c3423c4d1f7e41068deaf044d479c42f8d4f5648068df83e0d5b5ed06cc5"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_Normal.png": [
-      2071417,
-      "477d33295d5936866f420ca3562cae87238ace011001614f6fbcd6976cf4a8e7"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Shotcrete_Normal.png.meta": [
-      3069,
-      "21d17e9cd1596669423d473bf70fe90493b1c8ed3d14550becca795ba69e030b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Steel_BaseColor.png": [
-      1240547,
-      "d31a3ffb54f8b445c76901787deea34f5373643bd9a24d4fbd938074a30c6000"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Steel_BaseColor.png.meta": [
-      3069,
-      "1b23428188cc431dc616edf63ca8497686bbea1d557b9fd08e7f725b286768d2"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Steel_MetallicGloss.png": [
-      1147494,
-      "987d6824864bd62e8ae7a7ba16393f547a2e192aa9984a9b581482b642585db0"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Steel_MetallicGloss.png.meta": [
-      3069,
-      "7e9d8897c72bb4774526caffdd64ef97a4698d2b3bdba31397da92d0dddf86e3"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_BaseColor.png": [
-      1129577,
-      "cfb393fbe4450d72a60414baed84cf49045c3905dc3a6f0373d0fbf8f1e94f1f"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_BaseColor.png.meta": [
-      3069,
-      "e3bb92563a936dc5472e0f86a5627f358d05de533732d9bb40875c9e5d8e490b"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_MetallicGloss.png": [
-      2798854,
-      "16639378da42931f0c1a81d48097a55945d8c1a689cc010ad0666ab8683c8b24"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_MetallicGloss.png.meta": [
-      3069,
-      "d7c349a63f62b916d7b058e65f351269171c38b621cf4ac3882f9362abd439eb"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_Normal.png": [
-      1192528,
-      "ddbf93c5378cfeba4e221d8f9f1940288c4a3617a708dbc20935e9377071593d"
-    ],
-    "Assets/Art/Foundry/Surfaces/FND_Verdigris_Normal.png.meta": [
-      3069,
-      "23e3fcb44a0d47541683f66eeeb51ee210bfd19d3c6b7581d3ca84eb568b50ff"
-    ],
-    "Assets/Art/Foundry/Surfaces/TideOptics.png": [
-      721484,
-      "a9c220169e621975c2d98f988cba4479b849fe3e2f83b3ffc93db3b8a72b1a6e"
-    ],
-    "Assets/Art/Foundry/Surfaces/TideOptics.png.meta": [
-      3065,
-      "e3f5ec8a436c7f7da70aead0797d586fc0138c9d88fffd09c229f7bce53b6460"
-    ],
     "Assets/Art/Integrated/CalderaReload.anim": [
       4036675,
       "b4ba1389113a2d662403609856280e1f516216ea14ca5606b84a5fd408d4af5e"
@@ -2768,14 +1768,6 @@
       188,
       "cb5532b5efc5936bdf0c4c507e6b7caaa58cdcbd9b3f697ba302604f2a0131c1"
     ],
-    "Assets/Art/IronTideExclusion.png": [
-      70506,
-      "56a2b41e28c7506e94963b9cfa725a143178610e6a405cedbebd5621d7eda85d"
-    ],
-    "Assets/Art/IronTideExclusion.png.meta": [
-      3069,
-      "e0804209a1676033fb7106bd223e1fc12a8eae2927392af9f34cee231780cac8"
-    ],
     "Assets/Art/Mantle/Mantle.fbx": [
       2557452,
       "e83c56f0ea3e711f364299410d71af234f79774760d16890d4e44dfddc1a6639"
@@ -2783,390 +1775,6 @@
     "Assets/Art/Mantle/Mantle.fbx.meta": [
       3063,
       "0fa56c3d1ef6c61e9c1c9862fcd4cf44a256a6b1f398ee9b83d8e989f16cb07a"
-    ],
-    "Assets/Art/Mantle/Mantle_Coat.png": [
-      24016587,
-      "b95c29fae4cd529e3826a3c58fda118703ec3d3464308b982ed45765aab8b35f"
-    ],
-    "Assets/Art/Mantle/Mantle_Coat.png.meta": [
-      3069,
-      "8011555d63a0f0eaf83eec5082f179ce0bc12a7d6d26b04062593247496b1fc4"
-    ],
-    "Assets/Art/Mantle/Mantle_Response.png": [
-      21207466,
-      "136548312ccd079edd4a484f049b14153cdec0b33381fd02fc2a0f1419b48962"
-    ],
-    "Assets/Art/Mantle/Mantle_Response.png.meta": [
-      3069,
-      "5c0d61aafa8f9f69c2713e8023b9365f7b9ced184c3d959c1bd5964e5473765c"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_BaseColor.png": [
-      1545225,
-      "d9925fd14e6dcebb58ded55c0a26c8e40c076e5b956de4f1f4d455036f6df8da"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_BaseColor.png.meta": [
-      3069,
-      "4f42360161a8155677c05565a909c32909c2255c43778afead6c544fd8c53ae7"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_MetallicGloss.png": [
-      2909663,
-      "b79ab9b0b855f1ff4d522d3fc5cb2b58fe8f985838dd23f878e7f9f0475cc250"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_MetallicGloss.png.meta": [
-      3069,
-      "22ae6699bb2f6713c0db5d127b3afb3b2026454baea6c62521658dd540a7f5c0"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_Normal.png": [
-      939815,
-      "57886f0fdbd2271551a27f190e05347a2acb51c57f422a531207a2c8514a467b"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Glaze_Normal.png.meta": [
-      3069,
-      "0c789d313c5b80b713dd150d42097d8332d19dfd07ddba35a7330c8c1e819e8c"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_BaseColor.png": [
-      1451169,
-      "8c14f7eb75e247f01821982090217a3a72e9f90c018627756963b6702d7dbad4"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_BaseColor.png.meta": [
-      3069,
-      "a11a28486c998ffdb37dcb3d157e0dec7e0df584f24918f00251f0b169e72f4a"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_MetallicGloss.png": [
-      2890115,
-      "ce23d6ce859bb0e5619f5e1f1f8df9734ea879ab6d8c3e9928120e89c9f5138f"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_MetallicGloss.png.meta": [
-      3069,
-      "6f5b46a594d42c383cb03adc8790ea423446f782e0c3d09ccfbe3a7669154084"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_Normal.png": [
-      1242361,
-      "98f7acbec7f7424a728546b7fdd4d6a9b8f0e960b9d6c8cfdf5e6e23b3420cbe"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Kettle_Normal.png.meta": [
-      3069,
-      "a88f8188ff141cc430f6f64df7c31d1a1406112e81aeefee0459281fceedbe47"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_BaseColor.png": [
-      1317731,
-      "dc2d3a6917517fe39a1f897e1486c81150e4a43b904232e609bda0044ee3c19f"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_BaseColor.png.meta": [
-      3069,
-      "4283034dcd10993c4b7ac45011dd9462a6f05e758157f04ba09643360be2f4e1"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_MetallicGloss.png": [
-      3001160,
-      "f1b67fda7731c1d2cd8093091638515f2cad622e7376b6a4044761ecb7f936d9"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_MetallicGloss.png.meta": [
-      3069,
-      "3b4032b35d5cc2b7c1aef441a3f8f006c86a222114a797b79a92d976e53507de"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_Normal.png": [
-      1274532,
-      "ff5e0aebe5bb28a9c354c5ac900bc31428f2fe82ce06c7cce3a0b7dc5604a9ba"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Scale_Normal.png.meta": [
-      3069,
-      "816f72917005f057e005a96702a3e81cf419068360bf132875ee3ff34bc21e9b"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_BaseColor.png": [
-      1517232,
-      "86c8967f945439cac1fb00217e79d93da4b68a5f59ca7895327be13dd0f940c1"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_BaseColor.png.meta": [
-      3069,
-      "d1747b0158d8cd4242f5dd4fe4a296fe86ed86f9c832f8327f3cda8eff2e4b2c"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_MetallicGloss.png": [
-      3038923,
-      "fd309808f01502ff0941200db0f31bbf05fd97c16c2099df5d75e53638835d67"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_MetallicGloss.png.meta": [
-      3069,
-      "09b760f5e94edc4d0dbd3fb1f8a196d98e1fac704305f7cdc0fff63eba3dd195"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_Normal.png": [
-      1584508,
-      "5404d52aa6a666f560d21b5048b7bc615c243481dce89db98ed21e7049a80c4f"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Shale_Normal.png.meta": [
-      3069,
-      "913b20a132108d7d961a82b18cacedeafc22abc4ee962ddaca5cf8bd23ad7fbe"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_BaseColor.png": [
-      1273506,
-      "2ec2ce5ee27de9a7f091ca9e7bef3fb9e113e68407f133ceaffa3e7f5b780f1c"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_BaseColor.png.meta": [
-      3069,
-      "3a52d5cc620591c5b64e585bfae00ec37e1b064603a4e52a734340aba630dea6"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_MetallicGloss.png": [
-      3007156,
-      "4ae7949fa3472e2df775b58d048d9cafe162cc6abd5d5c9efe3269cd052cca53"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_MetallicGloss.png.meta": [
-      3069,
-      "55cef1874d7d022dc7a59d8a18b3940cf4ce16df511939d15c7349964809dc41"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_Normal.png": [
-      1239193,
-      "adf0ebc924603f30325971764f52469ea9802a9b2de2fa649ecad3ad25a104e5"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Slate_Normal.png.meta": [
-      3069,
-      "3b5f871416eea5fd2dfe0d96c5cca6239c5ab86544a10160936d5425c1efd98b"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_BaseColor.png": [
-      952166,
-      "4481e9d2f2c70bd19a72f4c00457a5448300c8bdc08e1ce93d22128d61218000"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_BaseColor.png.meta": [
-      3069,
-      "49953dbeb6e3914135eabb0ff5a9e54def9f17fdc2dca407fb756020209763e4"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_MetallicGloss.png": [
-      2969454,
-      "2dfeb65f82ed2af0e5d3dbfadcb576b191c64c213b247e624936531a366ab692"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_MetallicGloss.png.meta": [
-      3069,
-      "0135faf4dc1b7b84076b6582ec488569a123374730bf880b42aca7f58b05ecf5"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_Normal.png": [
-      1189962,
-      "cd7b94374c8f331eec62714de729431d51e841f9356a665c2b55bfad5cbaec93"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Soot_Normal.png.meta": [
-      3069,
-      "c370da1585820d395f1e452c267f1c7474d5638d1185680a1ef65a0888eb2c8c"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_BaseColor.png": [
-      1498444,
-      "8ba56857ed0803c1d59ca27399eca6f33d9c953417447f7cca53af33ce823363"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_BaseColor.png.meta": [
-      3069,
-      "132bcab4ad25e7ce762fae46c9ed441d62d3c247521e2c0e3db3c0b3dcd19963"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_MetallicGloss.png": [
-      3023279,
-      "d5e5a8b453be2a83183cbb743731c99a952ec6762642e0a7126d44363a12ef44"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_MetallicGloss.png.meta": [
-      3069,
-      "295b82ca5cf92181756d5e3288d5ad581854696cb110c8f5042188c1cd03caea"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_Normal.png": [
-      1257556,
-      "e1e82f524e4821a9d7d95128c19ab28ac414aa8703e61262e4c01b7669e54dc9"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Tin_Normal.png.meta": [
-      3069,
-      "51e7a77331983e5a58fd99bb9af80025f7a9353a660f23c6bf4f61f6a6e94a67"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_BaseColor.png": [
-      1477527,
-      "d54bde9f025b71ea7990534fcf331aa855b72322d81f25bd67608670a6955575"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_BaseColor.png.meta": [
-      3069,
-      "569246b9d34b27183db472fc8f41a4b4088cd1235a3b5ab84ca0030c8d8628dd"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_MetallicGloss.png": [
-      2925430,
-      "a82ecf14c40c524db216f9ae02c8e9212d7b7aa92f64f5a78415741756c85365"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_MetallicGloss.png.meta": [
-      3069,
-      "09607332191684995dff912f866813b133f6c28ce49c06381a2766b30d1799de"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_Normal.png": [
-      1395228,
-      "c889312a23bba6a46a64c8fe104262fe29dca130a186e35c19a3680204d282ca"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Twill_Normal.png.meta": [
-      3069,
-      "a6ba410b4e2d7bf0c905db164f1a42a33666dd3581255a87ed12c2a2344f7072"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_BaseColor.png": [
-      1381075,
-      "0f5f39393a81dba12ddaa673bf220a343c04dd5e5bf1bdb07b7eb6e6eedbe5d4"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_BaseColor.png.meta": [
-      3069,
-      "3c0b2e57099d76d5d77a097595180962a44c736c27397ac79859652ada9f93a4"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_MetallicGloss.png": [
-      3089584,
-      "c5632800a725e09aa5c1647e28f103049539f3c75c0071534dc4f0bd3be88f99"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_MetallicGloss.png.meta": [
-      3069,
-      "fc2a00668a0482f3eeeb76b66258a470c2dcd8c48eed4363a1d3dfacf845f931"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_Normal.png": [
-      1225511,
-      "4d51c89ebb9a955e86be0e3792e0fe4f1758ab762d3cacb6a96232e8d3ca72b4"
-    ],
-    "Assets/Art/RainShop/Surfaces/RNB_Ume_Normal.png.meta": [
-      3069,
-      "2c592e20637f521b80ed2ed7dc4e53309cfb582a51b66d33f898e2cb81b359b0"
-    ],
-    "Assets/Art/Reflections/Helios/Archive.exr": [
-      375796,
-      "e6643ffde0798fd74264a7e75d9521f969b79d74c36dc85f1aa377e69984dff3"
-    ],
-    "Assets/Art/Reflections/Helios/Archive.exr.meta": [
-      3070,
-      "ef821b5495fa6139b5872abaaf608ea321582c8a86b6ef3bea48efca4f258ff1"
-    ],
-    "Assets/Art/Reflections/Helios/Cables.exr": [
-      375082,
-      "37827fb85ee70fef567a2b6416c930c544b97a482e091a6b051767e492ed1961"
-    ],
-    "Assets/Art/Reflections/Helios/Cables.exr.meta": [
-      3070,
-      "88f767f6003e9b4a4a3eff80764002aa5cdb863e8d639bc738c65c39ffa279e3"
-    ],
-    "Assets/Art/Reflections/Helios/Drain.exr": [
-      383891,
-      "1e8c217559c885a4f29665b600056f0bcb87b5aa7f12e8b6419211118f454c60"
-    ],
-    "Assets/Art/Reflections/Helios/Drain.exr.meta": [
-      3070,
-      "e1b51c845ebb52e55c42986950ef893c1f2ac521453f676a4401b91a1d4eeddb"
-    ],
-    "Assets/Art/Reflections/Helios/Exit.exr": [
-      377758,
-      "b371c400557fb0347af0da6612a34c1f16c6adfb95a62dbb85aa9492c1c47ed0"
-    ],
-    "Assets/Art/Reflections/Helios/Exit.exr.meta": [
-      3070,
-      "5ec9bc563f939fdf21a654bd7870ab2b0e5011f22127d77540a2bce64fb1ca13"
-    ],
-    "Assets/Art/Reflections/Helios/Feed.exr": [
-      388755,
-      "c39dfd978348ed4319b462f4a94cb09a53b7bd5c9ec00e89ead7fb576dde8102"
-    ],
-    "Assets/Art/Reflections/Helios/Feed.exr.meta": [
-      3070,
-      "e025aa2eeaf08be56c2ce19f6ebbd4af70f0e886ea7b96b336bdb326770049fc"
-    ],
-    "Assets/Art/Reflections/Helios/Hangar.exr": [
-      387608,
-      "d1410b518cdfc2293903bd6447d9ed83684b35c8f8a38248c7d5c0c1e7dd2cf3"
-    ],
-    "Assets/Art/Reflections/Helios/Hangar.exr.meta": [
-      3070,
-      "aecf056a384408742416f8dbb94ded44cbb41ff11cf1adfbd75d7b8625a4b680"
-    ],
-    "Assets/Art/Reflections/Helios/Intake.exr": [
-      379845,
-      "00a26e6ebc211e3f768b11f3f06cf05fa982b1ac4fdd176681e7876e62e3051a"
-    ],
-    "Assets/Art/Reflections/Helios/Intake.exr.meta": [
-      3070,
-      "04b911a45fda4865b72506c86583b3f09aaf8a810435ceeb5e5eed0c075946d4"
-    ],
-    "Assets/Art/Reflections/Helios/Maintenance.exr": [
-      380546,
-      "18a471ab46bae41d20291cb16cbe648944c2970e64f744fc2ba2caa895ac9c9d"
-    ],
-    "Assets/Art/Reflections/Helios/Maintenance.exr.meta": [
-      3070,
-      "5a18e74e2d90df85c898c1356c87c6d7451cfd0389449f3963361d57d1f0ad43"
-    ],
-    "Assets/Art/Reflections/Helios/Pressure.exr": [
-      385957,
-      "607ccce2bca9daa8df920e965c1b56527ee86435ba7798645a26e5b447c923ff"
-    ],
-    "Assets/Art/Reflections/Helios/Pressure.exr.meta": [
-      3070,
-      "8826cf3696e89af15dff65b77312d5267c4154663fd4674b4b77629ecedce482"
-    ],
-    "Assets/Art/Reflections/Helios/Recovery.exr": [
-      386695,
-      "30ddec9d8998a8586252c4a1196f4f7f7c88ce2ec96ea99f020158a28ee6da1d"
-    ],
-    "Assets/Art/Reflections/Helios/Recovery.exr.meta": [
-      3070,
-      "dd03e324b918c09af7fdc1b99bcb712bdcdac14276155da384738c8e1490acb2"
-    ],
-    "Assets/Art/Reflections/Mare/Basin.exr": [
-      355251,
-      "7d9de633cbf335071757eafe7a933c72eeda092c4da7a898375fce26f2285cdd"
-    ],
-    "Assets/Art/Reflections/Mare/Basin.exr.meta": [
-      3070,
-      "5ffeeab8e73db667df08f30eccf6e531c0d740e424c2b6e05321737a9fdc4a1b"
-    ],
-    "Assets/Art/Reflections/Mare/Control.exr": [
-      355249,
-      "e9cf4627eb127f50772142251e62e882881ebefba9d97bf606944b2f2395de5d"
-    ],
-    "Assets/Art/Reflections/Mare/Control.exr.meta": [
-      3070,
-      "73f2180eb4e02496ea0a2bcc63b95704b6798a26818f146ab8731b9d2b0fa14c"
-    ],
-    "Assets/Art/Reflections/Mare/East.exr": [
-      355725,
-      "d42e3133ac5d7cad59932aeb63c2899678ea33dc10f6878816b3ea02c8b3940f"
-    ],
-    "Assets/Art/Reflections/Mare/East.exr.meta": [
-      3070,
-      "83668298fa9a111def377d3cf6788117a81dfe6523100bd95285cf65a312e668"
-    ],
-    "Assets/Art/Reflections/Mare/West.exr": [
-      348521,
-      "750680b13bc079cc2e75e0e0a24a8e6f0c1537c723fab29735adb2c79928eca9"
-    ],
-    "Assets/Art/Reflections/Mare/West.exr.meta": [
-      3070,
-      "1e01a97b58d55865a696a9b8f1cd2cd556f01100f73f29b04aae235ebfec8d2b"
-    ],
-    "Assets/Art/Reflections/Tide/Cap.exr": [
-      400057,
-      "cecd55b6ce647c41bade3a212782abef6e7163e1376c9edeeddc7664a9400eee"
-    ],
-    "Assets/Art/Reflections/Tide/Cap.exr.meta": [
-      3070,
-      "27e3e1e2e81acf2452fea1fe9029f47b008618ce6f06dbf7a550237f39f91d88"
-    ],
-    "Assets/Art/Reflections/Tide/East.exr": [
-      391927,
-      "f5f4388b86cd9b622d5ab81cbd57854afd97247fe2e20c225d5264864fcab384"
-    ],
-    "Assets/Art/Reflections/Tide/East.exr.meta": [
-      3070,
-      "1f5e696808767532db1812e528e9c07bfb96d8469922ee1c307ad275e699c9e8"
-    ],
-    "Assets/Art/Reflections/Tide/Transfer.exr": [
-      372609,
-      "601def25292cc6fd9f0a6c0aecb234669a999ef49d780210d1c6d5103282315c"
-    ],
-    "Assets/Art/Reflections/Tide/Transfer.exr.meta": [
-      3070,
-      "2edb9b87a4cf14f8596f080091daf9e7abab8c6c42305e2f85dcffd75b0c7ffb"
-    ],
-    "Assets/Art/Reflections/Tide/Well.exr": [
-      405218,
-      "b6e6f2c866fdb03e916bcfc4367d48adecdb2b33d0e364863aa3ad8b63fe4825"
-    ],
-    "Assets/Art/Reflections/Tide/Well.exr.meta": [
-      3070,
-      "9a9d4fef673c668b75360c6b151668f3f61e972264b37222283eb5c402462391"
-    ],
-    "Assets/Art/Reflections/Tide/West.exr": [
-      386861,
-      "3e08c751fdb93b60f476cc4a5850c877f9396fc1768253aaff58409783380408"
-    ],
-    "Assets/Art/Reflections/Tide/West.exr.meta": [
-      3070,
-      "6adccdbeb64e117e941d0f8fdfbb27e0e20853d71457ae32c0ab447652a6335a"
     ],
     "Assets/Art/Sentinels/Bracer/Bracer.fbx": [
       4566636,
@@ -3184,22 +1792,6 @@
       188,
       "7d3ff63ca1b48d82c3f7bf62e2f15336d9b746c6f208346a9c909863ed7adfc4"
     ],
-    "Assets/Art/Sentinels/Bracer/Bracer_Coat.png": [
-      25933218,
-      "255d2c554d954b79b4e2fde8552025148dcc37045590dc5f3a04e3970e7ef93b"
-    ],
-    "Assets/Art/Sentinels/Bracer/Bracer_Coat.png.meta": [
-      3069,
-      "81d1e6669dea4bb6ea46c2e165fce2529953262b9421d5b3324328336a638778"
-    ],
-    "Assets/Art/Sentinels/Bracer/Bracer_Response.png": [
-      23569120,
-      "3145345ac449be69c5d9b5d8849c3b292c04965ce0079a12e7fae20b6cbf2bf7"
-    ],
-    "Assets/Art/Sentinels/Bracer/Bracer_Response.png.meta": [
-      3069,
-      "5c6859a06412e70ce4c3c9d1da7437643b228d343e034b9e3e81dd345b78e28b"
-    ],
     "Assets/Art/Sentinels/Bracer/Field/Bracer.fbx": [
       1814812,
       "52fab60f7ef24ed8aff5486176cb13e87f1f18c185a6ffef5a429d8ed7e51b85"
@@ -3215,22 +1807,6 @@
     "Assets/Art/Sentinels/Bracer/Field/BracerField.asset.meta": [
       188,
       "51f10da513d14a014baa9143423abc3db31473d3a3fed3cdc96aa2e0c542fcf8"
-    ],
-    "Assets/Art/Sentinels/Bracer/Field/Bracer_Coat.png": [
-      1799995,
-      "2daa98ebaa7fd33354c4b3c0dde83011695f999bb74b766d52e31a5521a51d0f"
-    ],
-    "Assets/Art/Sentinels/Bracer/Field/Bracer_Coat.png.meta": [
-      3069,
-      "45a8a0b5ad8cde4b64885d14096dec7d2080ec5d7a7f0e0cb161e5e080f980cc"
-    ],
-    "Assets/Art/Sentinels/Bracer/Field/Bracer_Response.png": [
-      1452117,
-      "e2a3619de8c36655d2dcb3db4e1b38eba637b1b999d0fba82e342e341dcdbdc8"
-    ],
-    "Assets/Art/Sentinels/Bracer/Field/Bracer_Response.png.meta": [
-      3069,
-      "eb3f4bd92b0201b91a9ca6bc85be0be40ad488959f02efd11c0ef8309cbf32e9"
     ],
     "Assets/Art/Sentinels/Drones/Mender.fbx": [
       156476,
@@ -3352,70 +1928,6 @@
       3063,
       "9c3249d0efe933654f4794782fcdb1ce75b36576a5c8766b11784a8b1ce30037"
     ],
-    "Assets/Art/Sentinels/SentinelPatrol_Base.png": [
-      3927580,
-      "5f999e7393594a41bec1181b160f878a5211b4e75a020fccb9b35ec262734d84"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_Base.png.meta": [
-      3069,
-      "ef9eb347eefe33a737685200cf253e332392d80aa0c4dafa8607195ff7335996"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_E.png": [
-      17851,
-      "03a645524f23ff91f3017392a4fce3ad236361fb83405e490e37996210104fd2"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_E.png.meta": [
-      3069,
-      "6403c8c73f517cc21f49c30e1b684e6ace7bbe04eab340399591bde47735d0e8"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_Metal.png": [
-      4734999,
-      "9cf01d53a94cc183b16b82e0bc34810b746c1a08e9bae08042b6e0a179edd817"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_Metal.png.meta": [
-      3069,
-      "36e9a749408bbf379339c85dc97f22ab2cef64083739d61a6f3f3cd1b4f6d7e3"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_N.png": [
-      4705231,
-      "7601dacfbdb555588aac7464d8870d42aadabc283ee1fa2d8364f409034163b4"
-    ],
-    "Assets/Art/Sentinels/SentinelPatrol_N.png.meta": [
-      3069,
-      "8c45467ae65a751db4802ebaa7f7f010db5b2a9e990b3ec4512a7d9535c45409"
-    ],
-    "Assets/Art/Sentinels/Sentinel_Base.png": [
-      3487577,
-      "2ba4e0f77c88a72c2fe7aa1e78c3b74d6cebbf11a43f5e3598dcb822aaef786b"
-    ],
-    "Assets/Art/Sentinels/Sentinel_Base.png.meta": [
-      3069,
-      "0358000fc687c42f9ae26c0d075474ccb629cb7375f521d14f8ea29ac0c932d5"
-    ],
-    "Assets/Art/Sentinels/Sentinel_E.png": [
-      17850,
-      "2deec5e36ddfc97f93771755a64ff81464909c1cd85041cd2de7f3e6d10cbe4b"
-    ],
-    "Assets/Art/Sentinels/Sentinel_E.png.meta": [
-      3069,
-      "eb100720275ff1bde9cd9fe98d1d15019edb662b4ea5cb2dea3f3eef334e03b0"
-    ],
-    "Assets/Art/Sentinels/Sentinel_Metal.png": [
-      4020546,
-      "4b30799c0118ff92ba8d8b1ddb0e0b10824556762f36258595c239dc6a2512b2"
-    ],
-    "Assets/Art/Sentinels/Sentinel_Metal.png.meta": [
-      3069,
-      "f29acca097fe3f5bdd18da30bcd7f7eaf6b875b5f28c78d7511b0d9432610ac2"
-    ],
-    "Assets/Art/Sentinels/Sentinel_N.png": [
-      4407795,
-      "b96faae3f0b1fe3e7fb41169ff7d21579f05129857e0f5bb9aa4f53e0565ebde"
-    ],
-    "Assets/Art/Sentinels/Sentinel_N.png.meta": [
-      3069,
-      "2aa0ea28a4bf67c45a76cb52daad6328e3be4dd6d0dfce2962935eb68b0cace9"
-    ],
     "Assets/Art/Sentinels/Tide/TideLatch.fbx": [
       1274588,
       "d6e70d6175bb9aaa3d17a2ab1951cde15132324319ecd961f4cfe87fb244f4ba"
@@ -3440,62 +1952,6 @@
       3063,
       "46d4210ab96acd8e6e08d8089d5daba5c04313c2be22ef4b5fbabdf1ee6fe304"
     ],
-    "Assets/Art/Station/Point/Ink.png": [
-      192383,
-      "3a9c9f27dbb7eb56c0a3c8c78ddca9eaecc1afdfffd66b9d74a915f0fbc8ccaf"
-    ],
-    "Assets/Art/Station/Point/Ink.png.meta": [
-      3069,
-      "451a4b65d834655c48231c6f5dbc2dd8071a6fc3b18f0d6fb37fad9100a16e62"
-    ],
-    "Assets/Art/Station/Point/Milling.png": [
-      9608026,
-      "036728ed9b9ba96eec68694cecc3ad6fd5c146d8717876744a7cfdbb4f08b78e"
-    ],
-    "Assets/Art/Station/Point/Milling.png.meta": [
-      3069,
-      "e6da15d5351eef4a9369be1755912b4e4795d53fa70151ef71f8ec644f414026"
-    ],
-    "Assets/Art/Station/Point/Patina.png": [
-      7734436,
-      "316bf6dabbbc08dca44118b6b3dcd0ef6a174f89492c873a0e197fd02b7cc05c"
-    ],
-    "Assets/Art/Station/Point/Patina.png.meta": [
-      3069,
-      "b677a7d92ad9ab8f02bd8877505d4401569e17212a72dd960df07f5e46dc3cf6"
-    ],
-    "Assets/Art/Stratus/Bearing.png": [
-      606944,
-      "8454c5194e07b12162f2b8c21ef4f92b30aff1ab851ccd220cc7712d5ebaa01d"
-    ],
-    "Assets/Art/Stratus/Bearing.png.meta": [
-      3069,
-      "a85c32cbd1afb5254df5ad18d7dbea43a34a7db7282df46d2c6335961620889f"
-    ],
-    "Assets/Art/Stratus/Bristle.png": [
-      10184713,
-      "5ed6c7cfa104b1a31815c69e8286881823c2e1b20eccaa55e896ca5a9c9838d1"
-    ],
-    "Assets/Art/Stratus/Bristle.png.meta": [
-      3069,
-      "81c5b437fddda0fdd31bbf41d35d48d6fe56c4303a1b559f5209b9bfc1a366c0"
-    ],
-    "Assets/Art/Stratus/Granules.png": [
-      10612488,
-      "eb19d7d5db0aee7ff26b9a38b3b878b286dafd50aa101da98ada0ebe06cbda11"
-    ],
-    "Assets/Art/Stratus/Granules.png.meta": [
-      3069,
-      "e43e8cb97b1101ad144677935b4d6669544e7abd6001255273b81505e3d9bcfa"
-    ],
-    "Assets/Art/Stratus/Grip.png": [
-      2383037,
-      "66f9f46ffb4cfcd9a2f2f9cf1b0c9fd6e831c1f767332a10547ae05eb48cfadf"
-    ],
-    "Assets/Art/Stratus/Grip.png.meta": [
-      3069,
-      "a383bad66c05b7ae7edcb5e45f6782f1e2de7e245b0292eb5c21a5f86c394ba2"
-    ],
     "Assets/Art/Stratus/Stocks.asset": [
       5117,
       "7ed5b2fe1ca84f629777efc3a3fc96a658ee9ded6601c8c269df751698c2e589"
@@ -3511,14 +1967,6 @@
     "Assets/Art/Stratus/Stratus.fbx.meta": [
       3063,
       "36b1b25d50e1630d8f4dee0acd37dcf22ec1fe413f4ab6e2557a1952e755ff6f"
-    ],
-    "Assets/Art/Stratus/StratusCloud.png": [
-      1763762,
-      "f5b0d1875f50f18671910a523feeb32f6d4d02b07add416106cf4c2545a8f7b3"
-    ],
-    "Assets/Art/Stratus/StratusCloud.png.meta": [
-      3069,
-      "963ac9be61db4f31c9044d9e2c5f66bdf83d635796be235648963643f99663c4"
     ],
     "Assets/Resources/Audio/A4Arc.wav": [
       59276,
@@ -4112,62 +2560,6 @@
       488,
       "b6375053a66881fe493f1f938510de26a721c150882c9c4c4d9ee2ff4a254a50"
     ],
-    "Assets/Resources/Maps/bathyal.png": [
-      3295192,
-      "2baeedae688efda6ca858942aa12d89e8fb995ec71daa0dc0d06cb620cbe9a20"
-    ],
-    "Assets/Resources/Maps/bathyal.png.meta": [
-      3069,
-      "3d8cd04f5a8b7a794d0dff8a540bcd41cae0c56af1883bec74939685e73e0c43"
-    ],
-    "Assets/Resources/Maps/forge.png": [
-      1542567,
-      "842d08552353abdfe84329bd2909078c6b1ad415d32b4e36ce74420dcb075716"
-    ],
-    "Assets/Resources/Maps/forge.png.meta": [
-      3069,
-      "7c8faccc63e30a7aacdc34e62d78fd5938b83d2ebf3baa2688453876f673ef55"
-    ],
-    "Assets/Resources/Maps/helios.png": [
-      3204944,
-      "90d0e8ef6b619627297797f33b75442ae640338a0fc57072a2cd0b05f27c8b69"
-    ],
-    "Assets/Resources/Maps/helios.png.meta": [
-      3069,
-      "795f52599dd8022834368341cf68bbf98dd6e2f570d708189e3f1d7c43644875"
-    ],
-    "Assets/Resources/Maps/mare.png": [
-      2940528,
-      "d33c72fba078965c65a08016f14494ec7df9d8de60217390e0b50f0e06deb10c"
-    ],
-    "Assets/Resources/Maps/mare.png.meta": [
-      3069,
-      "18cbe2d9af4323be27aa7952ac1a27828f296a7fc739188e54faf651b61d4029"
-    ],
-    "Assets/Resources/Maps/stratus.png": [
-      2762521,
-      "2b9ed86a01546bb47ebd5eb66d93c9a79e88724951cf7028ec2e352c9f8e3b67"
-    ],
-    "Assets/Resources/Maps/stratus.png.meta": [
-      3069,
-      "a7ec6bb6a252025e21db7ee129d0b613f60eac11f07aaa36cb8060886596efab"
-    ],
-    "Assets/Resources/Maps/tidal.png": [
-      3759811,
-      "1cff7c115b2debec02507a6da22074ad4bf9e92cd3482482aecaec45262b0194"
-    ],
-    "Assets/Resources/Maps/tidal.png.meta": [
-      3069,
-      "6f9c1085c9952d4b89082a9e795cfa7284a072871abfbd5d4a5d040e9a4a92d4"
-    ],
-    "Assets/Resources/Presentation/RimeRelief.png": [
-      3583619,
-      "dac948b5342859889f82dd79ac967d48a07342171e271260f3b374b851ccc012"
-    ],
-    "Assets/Resources/Presentation/RimeRelief.png.meta": [
-      3069,
-      "bdd95d9ebf9858c304cd4753799a973e113af72058a805fc5ebbfecaf6a04d35"
-    ],
     "Assets/UI/Menu/Resources/NotoSansCJKsc-Regular.otf": [
       16437364,
       "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
@@ -4176,13 +2568,9 @@
       501,
       "23041e4fe45ee98ba2439c3d3dd2c0aa4a07d4394b9250ead985235064f11d95"
     ],
-    "Assets/UI/Menu/Resources/Watch.png": [
-      2492038,
-      "d896abe2b24371c4bc83637ac362997e307da1340b85bf42e8f38735ffdd8dd0"
-    ],
-    "Assets/UI/Menu/Resources/Watch.png.meta": [
-      3069,
-      "c9665f1367ade8954d50ec2c74bce22042143efd0084692f1bcbaac745905e0e"
+    "ArtSource/Fonts/NotoSansCJK-LICENSE.txt": [
+      4562,
+      "5a30c9c3809ae7d689fd2ef9903f228440c3490596f39a772d6a5bd144988d92"
     ]
   }
 }

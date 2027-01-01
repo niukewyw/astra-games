@@ -36,19 +36,21 @@ The two large editor projects keep their code, configuration and build inputs in
 
 | Project | Data | Command from repository root |
 | --- | --- | --- |
-| [Iron Tide Exclusion](../games/iron-tide-exclusion) | [1,045 files · 1.50 GiB ZIP](https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Iron-Tide-Exclusion-Project-Assets.zip) | `python tools/restore_assets.py iron-tide-exclusion` |
+| [Iron Tide Exclusion](../games/iron-tide-exclusion) | [Core · 777 MiB](https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Iron-Tide-Exclusion-Core-Assets.zip) + [Textures · 761 MiB](https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Iron-Tide-Exclusion-Textures.zip) | `python tools/restore_assets.py iron-tide-exclusion` |
 | [Undertow](../games/undertow) | [33 files · 341 MiB ZIP](https://github.com/niukewyw/astra-games/releases/download/v1.0.0/Undertow-Project-Assets.zip) | `python tools/restore_assets.py undertow` |
 
 The [installer](../tools/restore_assets.py) checks the archive and each file against [versioned SHA-256 manifests](../tools/assets). It checks existing files, installs missing files and stops on modified data. A re-run needs no download when the files already match. Save your changes before replacing modified data. If automatic downloading fails, download the ZIPs above without renaming them, then run this example from the repository root.
 
-脚本会检查压缩包及每个文件的大小和 SHA-256。已匹配的文件会跳过，遇到本地修改会停止。请先保存自己的改动。下载不稳定时，可手动下载上面两个 ZIP，保留原文件名。下例从本地目录还原两个工程，第二行仅校验文件。只做一个项目时，将 `all` 改为对应项目名。
+**Iron Tide Exclusion needs both Core and Textures.** One command restores both archives. If interrupted between packs, run it again. It skips files that already match.
+
+脚本会检查压缩包及每个文件的大小和 SHA-256。已匹配的文件会跳过，遇到本地修改会停止。请先保存自己的改动。《铁潮禁区》需要 Core 和 Textures 两个包，一条命令会依次处理两者。下载不稳定时，可手动下载所需的 ZIP，保留原文件名。下例从本地目录还原两个工程，第二行仅校验文件。只做一个项目时，将 `all` 改为对应项目名。
 
 ~~~powershell
 python tools/restore_assets.py all --from-dir "E:\Downloads"
 python tools/restore_assets.py all --verify
 ~~~
 
-For manual extraction, place the Unity pack's `Assets` and `ArtSource` inside `games/iron-tide-exclusion`. Place the Unreal pack's `Content/Payload` inside `games/undertow`. Use a clean checkout to avoid overwriting local changes.
+For manual extraction, unpack both Unity archives into `games/iron-tide-exclusion`, merging the `Assets` directories. Place the Unreal pack's `Content/Payload` inside `games/undertow`. Use a clean checkout to avoid overwriting local changes.
 
 手动解压时请对准游戏工程根目录，避免多套一层文件夹。玩家只需下载试玩包，不需要工程素材包。源码 ZIP 不包含上述大型素材。
 
