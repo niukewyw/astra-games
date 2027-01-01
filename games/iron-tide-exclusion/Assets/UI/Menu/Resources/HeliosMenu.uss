@@ -1,0 +1,153 @@
+.helios-menu {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    color: rgb(222, 222, 213);
+    font-size: 21px;
+    -unity-text-align: middle-left;
+}
+.helios-menu .unity-label {
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+}
+.helios-menu .unity-button {
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    background-image: none;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(211, 214, 207);
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+.menu-veil, .scrim { position: absolute; top: 0; left: 0; bottom: 0; right: 0; }
+.menu-lane { position: absolute; left: 104px; width: 500px; top: 81px; bottom: 54px; }
+.menu-lane.wide { width: 820px; top: 47px; bottom: 36px; }
+.menu-lane.title-page { width: 400px; top: 137px; bottom: 57px; }
+.menu-head { margin-top: 13px; flex-shrink: 0; }
+.menu-head.hero, .menu-lane.wide .menu-head { margin-top: 0; }
+.menu-title { height: 79px; font-size: 54px; letter-spacing: 3px; -unity-font-style: bold; color: rgb(237, 235, 220); }
+.hero .menu-title { height: 96px; color: rgba(0,0,0,0); }
+.stencil { position: absolute; top: 0; left: 0; width: 370px; height: 88px; }
+.wide .menu-title { height: 66px; font-size: 43px; }
+.menu-subtitle { height: 32px; font-size: 18px; letter-spacing: 1px; color: rgb(199, 192, 173); }
+.hero .menu-subtitle { letter-spacing: 7px; font-size: 17px; color: rgb(214, 192, 157); }
+.menu-body { margin-top: 58px; flex-grow: 1; }
+.title-page .menu-body { margin-top: 77px; }
+.wide .menu-body { margin-top: 22px; }
+.helios-menu .command {
+    width: 100%;
+    height: 61px;
+    padding-left: 0;
+    padding-right: 15px;
+    color: rgb(197, 201, 194);
+}
+.helios-menu .command.chosen { color: rgb(247, 241, 218); }
+.helios-menu .command.locked { opacity: .54; }
+.command .command-label { flex-grow: 1; font-size: 24px; letter-spacing: 1px; }
+.command.chosen .command-label { -unity-font-style: bold; padding-left: 15px; }
+.command .command-meta { font-size: 16px; color: rgb(179, 181, 170); }
+.command.chosen .command-meta { color: rgb(231, 178, 105); }
+.command-cursor { display: none; position: absolute; left: -5px; width: 8px; height: 30px; }
+.command.chosen .command-cursor { display: flex; }
+.menu-chevron { width: 18px; height: 20px; margin-left: 16px; }
+.menu-hint { height: 45px; font-size: 17px; color: rgb(199, 201, 192); }
+.helios-menu .menu-hint { white-space: normal; }
+.menu-hint.error { color: rgb(255, 177, 103); }
+.menu-keys { height: 31px; font-size: 15px; color: rgb(154, 162, 159); }
+.equipment { margin-top: 36px; width: 100%; }
+.on-bench .menu-keys { height: 53px; }
+.on-bench .menu-hint { font-size: 16px; }
+.title-page .command.locked .command-label { flex-grow: 0; margin-right: 22px; }
+.title-page .command.locked .command-meta { font-size: 15px; color: rgb(204,207,202); }
+.weapon-type { font-size: 23px; color: rgb(225, 180, 111); height: 42px; }
+.data-sheet { margin-top: 12px; margin-bottom: 37px; }
+.spec-row { flex-direction: row; align-items: center; height: 45px; border-bottom-width: 1px; border-bottom-color: rgba(189,190,180,.13); }
+.spec-title { font-size: 17px; color: rgb(173, 177, 169); flex-grow: 1; }
+.spec-value { font-size: 19px; color: rgb(227, 228, 220); }
+.helios-menu .equipment .command { height: 52px; }
+.equipment .command-label { font-size: 21px; }
+.stats { flex-direction: row; height: 85px; margin-bottom: 25px; }
+.stat { flex-grow: 1; width: 33%; }
+.stat-title { color: rgb(167, 170, 165); font-size: 16px; }
+.stat-value { height: 54px; color: rgb(244, 242, 228); -unity-font-style: bold; font-size: 32px; }
+.scrim { background-color: rgba(6, 8, 9, .69); align-items: center; justify-content: center; }
+.dialog { width: 600px; padding: 34px 40px 36px 40px; background-color: rgb(23, 26, 27); border-top-width: 3px; border-top-color: rgb(202, 204, 194); }
+.dialog.danger { border-top-color: rgb(245, 169, 81); }
+.dialog-title { height: 55px; font-size: 32px; -unity-font-style: bold; }
+.helios-menu .dialog-copy { white-space: normal; font-size: 20px; color: rgb(202, 205, 195); min-height: 78px; margin-top: 10px; margin-bottom: 24px; }
+.dialog-actions, .actions { flex-direction: row; justify-content: flex-end; align-items: center; }
+.helios-menu .action {
+    min-width: 145px;
+    height: 50px;
+    margin-left: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-width: 1px;
+    border-color: rgba(170, 175, 168, .45);
+    background-color: rgba(39, 42, 42, .8);
+    justify-content: center;
+}
+.helios-menu .action.chosen { background-color: rgb(234, 162, 82); color: rgb(22, 22, 20); border-color: rgb(234, 162, 82); }
+.action-label { font-size: 19px; }
+.actions { margin-top: 23px; }
+.tabs { flex-direction: row; margin-bottom: 14px; }
+.helios-menu .tab { flex-grow: 1; justify-content: center; height: 46px; border-bottom-width: 2px; border-bottom-color: rgba(179, 180, 169, .27); color: rgb(179, 180, 169); }
+.helios-menu .tab:hover { background-color: rgba(145, 134, 111, .24); }
+.helios-menu .tab.active { border-bottom-color: rgb(234, 162, 82); color: rgb(234, 162, 82); }
+.tab-label { font-size: 20px; }
+.option {
+    height: 53px;
+    flex-direction: row;
+    align-items: center;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(191, 192, 180, .18);
+    padding-left: 17px;
+    padding-right: 15px;
+    background-color: rgba(17, 20, 20, .55);
+    border-left-width: 3px;
+    border-left-color: rgba(0, 0, 0, 0);
+}
+.option.chosen { background-color: rgba(60, 60, 52, .88); border-left-color: rgb(234, 162, 82); }
+.option .option-name { flex-grow: 1; font-size: 20px; }
+.helios-menu .option-value { min-width: 155px; font-size: 19px; -unity-text-align: middle-center; color: rgb(234, 224, 200); }
+.helios-menu .level { margin-left: 18px; width: 42px; height: 40px; justify-content: center; }
+.helios-menu .cycle-center { width: 155px; height: 40px; justify-content: center; }
+.helios-menu .level:hover { background-color: rgba(221, 160, 90, .23); }
+.level .menu-chevron { margin-left: 0; color: rgb(191, 187, 174); }
+.rail { height: 38px; width: 305px; justify-content: center; }
+.rail-track { height: 4px; background-color: rgb(86, 87, 81); }
+.rail-fill { height: 4px; background-color: rgb(202, 160, 107); }
+.rail-handle { position: absolute; width: 9px; height: 20px; right: -4px; top: -8px; background-color: rgb(225, 224, 214); }
+.helios-menu .numeric { min-width: 102px; -unity-text-align: middle-right; }
+.swatch { width: 19px; height: 19px; border-width: 1px; border-color: rgba(255,255,255,.35); }
+.helios-menu .keycap { width: 205px; height: 34px; justify-content: center; border-width: 1px; border-color: rgba(195, 189, 171, .38); background-color: rgba(22,22,20,.6); }
+.keycap .option-value { font-size: 17px; }
+
+
+.helios-menu .setup-body { margin-top: 46px; }
+.helios-menu .selection { height: 65px; border-bottom-width: 1px; border-bottom-color: rgba(189,209,214,.18); }
+.helios-menu .selection .option-name { color: rgb(177,190,191); }
+.helios-menu .selection .option-value { font-size: 22px; min-width: 166px; }
+.helios-menu .selection.chosen { background-color: rgba(87,78,63,.81); }
+.helios-menu .selection.chosen .option-value { color: rgb(255,197,129); }
+.helios-menu .match-rule { margin-top: 25px; height: 73px; color: rgb(194,203,199); font-size: 19px; white-space: normal; }
+.helios-menu .match-best { height: 31px; color: rgb(231,186,131); font-size: 19px; }
+.helios-menu .match-record { height: 27px; margin-bottom: 26px; color: rgb(176,188,190); font-size: 17px; }
+.helios-menu .arena-still { position: absolute; top: 0; bottom: 0; left: 0; right: 0; background-size: cover; background-position: center; }
+.helios-menu .map-tag { position: absolute; bottom: 95px; right: 82px; width: 426px; background-color: rgba(7,15,19,.90); padding: 17px 22px; border-left-width: 5px; border-left-color: rgb(255,149,68); }
+.helios-menu .map-name { font-size: 30px; height: 48px; -unity-font-style: bold; }
+.helios-menu .map-description { font-size: 18px; height: 31px; color: rgb(174,199,203); }
+.helios-menu .stats-detail { height: 42px; font-size: 18px; color: rgb(189,207,209); margin-bottom: 24px; }
+.helios-menu .best-note { color: rgb(255,175,98); height: 36px; font-size: 18px; }
+.helios-menu .manual-line { height: 61px; flex-direction: row; align-items: center; border-bottom-width: 1px; border-bottom-color: rgba(167,199,203,.19); }
+.helios-menu .manual-title { width: 148px; font-size: 20px; color: rgb(245,176,102); -unity-font-style: bold; }
+.helios-menu .manual-detail { white-space: normal; width: 668px; font-size: 18px; color: rgb(222,224,216); }

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42edca4b2aa47834cac09ef69977651c, type: 3}
+  m_Name: CalderaSpec
+  m_EditorClassIdentifier: IronTideExclusion.Runtime::WeaponProfile
+  displayName: "\u7194\u7089"
+  designation: CALDERA  /  B9
+  viewModel: {fileID: 4266146190054309203, guid: 0ddc167f715ad73489d625ad2f45770a, type: 3}
+  hipPosition: {x: 0.174, y: -0.19, z: 0.355}
+  aimPosition: {x: 0, y: -0.134, z: 0.335}
+  reloadOffset: {x: -0.004, y: 0.08, z: 0.065}
+  reloadEuler: {x: -11, y: -14, z: -30}
+  capacity: 8
+  startingReserve: 32
+  interval: 0.76
+  reloadSeconds: 1.86
+  damage: 19
+  falloffStart: 5.5
+  reach: 24
+  spread: 4.85
+  projectiles: 9
+  noiseRadius: 38
+  recoil: 1.95
+  trail: {r: 1, g: 0.54, b: 0.14, a: 1}

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!--
+Tidebreak | Astra Games by niukewyw
+Developed autonomously by GPT-6.3 Astra. Source and credits:
+https://github.com/niukewyw/astra-games/tree/main/games/tidebreak
+Project code:
+MIT License
+
+Copyright (c) 2027 niukewyw
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Original art and audio where licensable: CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Rock Face 03 by Poly Haven (CC0).
+Third-party licenses apply to the respective components.
+https://github.com/niukewyw/astra-games/blob/main/THIRD_PARTY.md
+-->
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#08141b">
+<title>掠潮 · TIDEBREAK</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%23061119'/%3E%3Cpath d='M6 34L18 13H43L39 20H23L15 34ZM19 34L25 23H38L34 29H29L26 34Z' fill='%23deff49'/%3E%3C/svg%3E">
+<!--STYLE-->
+</head>
+<body data-phase="loading">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" id="library">
+  <symbol id="wing" viewBox="0 0 50 30"><path d="M0 28 15 2H50L45 10H21L10 28ZM15 28 24 14H43L39 21H29L25 28ZM30 28 33 24H37L34 28Z" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="soundOn" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="soundOff" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6M22 9l-6 6"/></symbol>
+  <symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4M15 4v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><path d="m10 2-.7 2.6-1.9 1.1-2.6-.6-2 3.4 1.9 2v3l-1.9 2 2 3.4 2.6-.6 1.9 1.1L10 22h4l.7-2.6 1.9-1.1 2.6.6 2-3.4-1.9-2v-3l1.9-2-2-3.4-2.6.6-1.9-1.1L14 2Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+  <symbol id="pad" viewBox="0 0 24 24"><path d="M8.1 5h7.8c2.4 0 3.7 2 4.3 4.2l1.5 6.7c.5 2.8-2.3 4-4 2l-2.3-2.7H8.6l-2.3 2.7c-1.7 2-4.5.8-4-2l1.5-6.7C4.4 7 5.7 5 8.1 5Z"/><path d="M6 10.2h4m-2-2v4M15 11h.16M17.5 9h.16"/></symbol>
+  <symbol id="enter" viewBox="0 0 24 24"><path d="M21 5v9H3m5-5-5 5 5 5"/></symbol>
+  <symbol id="go" viewBox="0 0 32 24"><path fill="currentColor" stroke="none" d="M1 2h8l9 10-9 10H1l9-10Zm13 0h8l9 10-9 10h-8l9-10Z"/></symbol>
+  <symbol id="trophy" viewBox="0 0 24 24"><path d="M7 4h10v5c0 8-10 8-10 0ZM7 6H3q0 6 5 6m9-6h4q0 6-5 6m-4 3v5m-4 0h8"/></symbol>
+  <symbol id="route" viewBox="0 0 24 24"><path d="M6 22C4 17 1 14 1 10a5 5 0 1 1 10 0c0 4-3 7-5 12ZM6 10h.1M12 19h6a3 3 0 0 0 0-6h-1a3 3 0 0 1 0-6h3m0-3 3 3-3 3"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4M12 6V2m6 6 2-2m-8 8 4-4"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="m11 5-7 7 7 7m-7-7h17"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4" stroke-linecap="square"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 2 8M4 4v6h6"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3Z"/></symbol>
+  <symbol id="gateIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M1 12h5m12 0h5M12 1v5m0 12v5"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 1h10l-6 8h6L6 24l3-11H4Z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L21 6"/></symbol>
+</svg>
+
+<canvas id="world" aria-label="掠潮实时飞行赛道"></canvas>
+<div class="shade" aria-hidden="true"></div>
+<header id="utilities" hidden>
+  <button class="round" id="sound" title="静音 (M)" aria-label="静音"><svg><use href="#soundOn"/></svg></button>
+  <button class="round" id="fullscreen" title="全屏 (F)" aria-label="全屏"><svg><use href="#full"/></svg></button>
+</header>
+<main id="homeScreen" hidden>
+ <section class="intro">
+  <div class="game-type"><span></span>计时挑战<i></i>TIME TRIAL</div>
+  <h1 aria-label="掠潮 TIDEBREAK">
+    <svg class="title-art" viewBox="0 0 349 106" fill="currentColor" aria-hidden="true">
+      <g transform="translate(25 1) skewX(-13)">
+        <path d="M14 3h18v15h12l-4 14h-8v13l10-3-2 14-8 3v33l-9 9H0l5-14h9V64L0 68V53l14-4V32H0l4-14h10Z"/>
+        <path d="M73 3h26l5 10h31l-5 13H44l4-13h29ZM47 30h80v24l-6 7H47Zm18 11v9h43v-9Z" fill-rule="evenodd"/>
+        <path d="M79 59h18v34l-8 8H65l4-14h10ZM52 65h20L53 94H33Zm49 0h19l13 29h-21Z"/>
+        <path d="M151 5h19l13 17h-22Zm-3 26h18l13 17h-21Zm11 24h18l-12 46h-23Z"/>
+        <path d="M202 3h17v9h18l-3 12h-15v6h14v41h-14v6h16l-3 13h-13v11h-17V90h-22l3-13h19v-6h-15V30h15v-6h-20l3-12h17Zm0 38v5h16v-5Zm0 14v5h16v-5Z" fill-rule="evenodd"/>
+        <path d="M240 5h53v87l-8 9h-25l4-14h12V69h-21l-7 32h-17l9-39Zm16 14v12h20V19Zm0 25v12h20V44Z" fill-rule="evenodd"/>
+        <path class="accent" d="M302 5h18l-15 43h-8Zm22 0h8l-23 43h-2Z"/>
+      </g>
+    </svg>
+    <span class="roman">TIDEBREAK</span>
+  </h1>
+  <div class="race-data"><span>曦光海峡</span><b></b><span>6.24 <small>KM</small></span><b></b><span>24 道航门</span></div>
+  <button class="primary launch" id="launch"><svg class="go"><use href="#go"/></svg><strong>开始竞速</strong><span class="enter-hint">ENTER <svg><use href="#enter"/></svg></span></button>
+  <nav class="subnav" aria-label="赛前选项">
+    <button data-action="guide"><svg><use href="#pad"/></svg>飞行指南</button>
+    <button data-action="settings"><svg><use href="#gear"/></svg>设置</button>
+  </nav>
+ </section>
+ <div class="record"><svg><use href="#trophy"/></svg><span>个人最佳</span><b id="pbTime">––:––.––</b></div>
+ <section class="livery" aria-label="飞行器涂装">
+   <div class="livery-name"><span>VX-07</span> 雨燕</div>
+   <div class="livery-control"><button aria-label="上一款涂装" id="prevPaint"><svg><use href="#left"/></svg></button>
+     <span id="paintName" aria-live="polite">日珥</span><div class="swatches" aria-label="涂装">
+       <button data-paint="0" aria-label="日珥" style="--paint:#cd4721"></button>
+       <button data-paint="1" aria-label="深潜" style="--paint:#40a99b"></button>
+       <button data-paint="2" aria-label="极昼" style="--paint:#d6a23b"></button>
+     </div>
+     <button aria-label="下一款涂装" id="nextPaint"><svg><use href="#right"/></svg></button></div>
+ </section>
+</main>
+
+<section id="hud" hidden aria-label="飞行仪表">
+  <div class="chrono"><label><svg><use href="#clock"/></svg>用时</label><b id="timeText">00:00.00</b><small id="penalty"></small></div>
+  <div class="progress">
+    <div class="track"><span id="trackFill"></span><div id="ticks"></div><b id="shipTick"></b></div>
+    <div class="sector"><span id="sector">01　晨曦海湾</span><span id="remain">6.24 KM</span></div>
+  </div>
+  <div class="gate-score"><div><label><svg><use href="#gateIcon"/></svg>穿门</label><b id="gates">00</b><i> / 24</i></div>
+    <button class="round" id="pauseButton" title="暂停 (Esc)" aria-label="暂停"><svg><use href="#pause"/></svg></button></div>
+  <div id="marker" hidden><div id="gateRange"></div><div class="locator"></div></div>
+  <div id="notice" role="status"></div>
+  <div class="altitude"><label>高度</label><span class="meter"><b id="altText">08</b> M</span>
+    <div class="altScale"><i id="altFill"></i><b id="targetAlt"></b></div><small id="skim">贴海充能</small></div>
+  <div class="velocity">
+    <div class="meter"><b id="speedText">000</b><span>KM/H</span></div>
+    <div class="capacity"><div id="powerFill"></div></div>
+    <div class="power-label"><svg><use href="#bolt"/></svg><b id="powerText">70%</b><span id="powerState">推进就绪</span><kbd>空格</kbd></div>
+  </div>
+  <div id="feedback"><strong></strong><span></span></div>
+  <div id="countdown" hidden></div>
+  <div id="keyHelp"><span><kbd>A</kbd><kbd>D</kbd> 转向</span><span><kbd>W</kbd><kbd>S</kbd> 升降</span><span><kbd>空格</kbd> 推进</span><span><kbd>Shift</kbd> 减速</span></div>
+  <div id="touch" hidden>
+    <div id="padZone"><div id="thumbArea"><b id="thumb"></b></div></div>
+    <button id="boostBtn" class="touch-btn"><svg><use href="#bolt"/></svg>推进</button>
+    <button id="brakeBtn" class="touch-btn">减速</button>
+    <button class="round" id="touchCam" aria-label="视角"><svg><use href="#camera"/></svg></button>
+  </div>
+</section>
+
+<section id="finishScreen" hidden>
+  <div class="finish-content">
+    <div class="game-type"><span></span>曦光海峡<i></i>FINISH</div>
+    <h2>冲线成绩</h2>
+    <div class="result-time"><b id="resultTime"></b><strong id="rank"></strong></div>
+    <div id="improvement"></div>
+    <div class="summary">
+      <div><span>成功穿门</span><b id="resultGates"></b></div>
+      <div><span>完美穿门</span><b id="perfect"></b></div>
+      <div><span>最高时速</span><b id="peak"></b></div>
+      <div><span>累计罚时</span><b id="cost"></b></div>
+    </div>
+    <div id="goalText"></div>
+    <button class="primary" id="retry"><svg><use href="#undo"/></svg><strong>再飞一次</strong><span class="enter-hint">ENTER <svg><use href="#enter"/></svg></span></button>
+    <button class="plain" data-action="home"><svg><use href="#home"/></svg>返回主界面</button>
+  </div>
+</section>
+
+<aside id="overlay" hidden>
+  <section class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+    <header><div><p id="panelTag"></p><h2 id="panelTitle"></h2></div><button id="dismiss" class="round" title="关闭 (Esc)" aria-label="关闭"><svg><use href="#close"/></svg></button></header>
+    <div id="pausePanel" hidden>
+      <button class="primary" id="resume"><svg class="go"><use href="#go"/></svg><strong>继续飞行</strong><span class="enter-hint">ESC</span></button>
+      <button class="option" id="photo"><svg><use href="#camera"/></svg>拍照模式<kbd>P</kbd></button>
+      <button class="option" id="restart"><svg><use href="#undo"/></svg>重新开赛<kbd>R</kbd></button>
+      <button class="option" data-action="guide"><svg><use href="#pad"/></svg>飞行指南</button>
+      <button class="option" data-action="settings"><svg><use href="#gear"/></svg>设置</button>
+      <button class="option" data-action="home"><svg><use href="#home"/></svg>返回主界面</button>
+    </div>
+    <div id="settingsPanel" hidden>
+      <div class="setting"><label for="quality">画质</label><select id="quality"><option value="auto">自动</option><option value="eco">流畅</option><option value="high">高</option><option value="ultra">电影</option></select></div>
+      <div class="setting"><label for="cameraMode">飞行视角 <kbd>C</kbd></label><select id="cameraMode"><option value="0">追尾</option><option value="1">远景</option><option value="2">机头</option></select></div>
+      <div class="setting"><label for="motion">动态模糊与震动</label><input class="switch" type="checkbox" id="motion"></div>
+      <div class="setting"><label for="ghost">个人最佳影子</label><input class="switch" type="checkbox" id="ghost"></div>
+      <div class="setting"><label for="stats">显示帧率</label><input class="switch" type="checkbox" id="stats"></div>
+      <div class="setting"><label for="sensitivity">操控灵敏度</label><input type="range" min="65" max="145" step="5" id="sensitivity"><output for="sensitivity"></output></div>
+      <div class="setting"><label for="music">音乐</label><input type="range" min="0" max="100" id="music"><output for="music"></output></div>
+      <div class="setting"><label for="sfx">音效</label><input type="range" min="0" max="100" id="sfx"><output for="sfx"></output></div>
+      <div class="setting"><label for="mute">全部静音 <kbd>M</kbd></label><input class="switch" type="checkbox" id="mute"></div>
+      <p id="profileNote" class="hint">设置和最佳成绩保存在当前浏览器。</p>
+    </div>
+    <div id="guidePanel" hidden>
+      <p class="objective">自动向前飞行。依次穿过 24 道航门，用最短时间抵达终点。</p>
+      <div class="legend"><span>左转 / 右转</span><span><kbd>A</kbd><kbd>D</kbd> 或 <kbd>←</kbd><kbd>→</kbd></span></div>
+      <div class="legend"><span>爬升 / 下降</span><span><kbd>W</kbd><kbd>S</kbd> 或 <kbd>↑</kbd><kbd>↓</kbd></span></div>
+      <div class="legend"><span>按住推进 / 减速</span><span><kbd>空格</kbd> / <kbd>Shift</kbd></span></div>
+      <div class="legend"><span>视角 / 拍照 / 暂停</span><span><kbd>C</kbd><kbd>P</kbd><kbd>Esc</kbd></span></div>
+      <div class="legend"><span>重新开赛 / 全屏 / 隐藏仪表</span><span><kbd>R</kbd><kbd>F</kbd><kbd>H</kbd></span></div>
+      <p class="hint"><strong>穿门补能</strong> 从中心穿过可补 33%，从边缘穿过补 22%。在 2–5 米高度贴海飞行还能持续充能。</p>
+      <p class="hint"><strong>罚时规则</strong> 漏门加 2 秒，撞岩壁加 1 秒。触水会减速。55 秒内完成可获 S 级。</p>
+      <p class="hint" id="extraHelp">触屏可用左侧摇杆和右侧按钮。手柄用左摇杆飞行，右扳机推进，左扳机减速。</p>
+      <button id="guideBack" class="plain"><svg><use href="#back"/></svg>返回</button>
+    </div>
+  </section>
+</aside>
+<div id="photoMode" hidden>
+  <div class="photobar">
+    <div id="optics" hidden>
+      <label>视角<input type="range" id="angle" min="19" max="78" value="46"><output>46°</output></label>
+      <label>虚化<input type="range" id="aperture" min="0" max="100" value="0"><output>0%</output></label>
+      <label>倾角<input type="range" id="tilt" min="-35" max="35" value="0"><output>0°</output></label>
+      <div><label><input type="checkbox" id="raceGates" checked> 显示航门</label><button id="resetLens">重置镜头</button></div>
+    </div>
+    <button id="tune" aria-expanded="false" aria-controls="optics">镜头</button><span>左键环绕 · 右键平移 · 滚轮缩放 · H 隐藏</span>
+    <button id="savePhoto" aria-label="保存照片" title="保存照片 (J)"><svg><use href="#camera"/></svg><span>保存照片</span></button>
+    <button id="saveLarge" title="高清保存 (Shift + J)" hidden>4K 保存</button>
+    <button id="closePhoto" aria-label="退出拍照"><svg><use href="#close"/></svg></button>
+  </div>
+</div>
+<output id="statsText" hidden></output>
+<div id="toast" role="status" hidden></div>
+<section id="loader">
+ <svg class="splashIcon"><use href="#wing"/></svg><b>TIDEBREAK</b>
+ <div id="loadLine"><span></span></div><p id="loadMsg">正在准备航线</p>
+</section>
+<noscript>此游戏需要启用 JavaScript 的浏览器。</noscript>
+<!--GAME-->
+</body>
+</html>

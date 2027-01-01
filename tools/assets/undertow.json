@@ -1,0 +1,140 @@
+{
+  "release": "v1.0.0",
+  "archive": "Undertow-Project-Assets.zip",
+  "size": 357998989,
+  "sha256": "10d3a664d98d416853db2712d128cc379511cb8cefead3baca3938744d5aa7a7",
+  "files": {
+    "Content/Payload/cabin.utm": [
+      7836992,
+      "69aa5c98379d0989b4ed0bd4904f1aa492762d1ecd7c55e48e6fcc1de3f24204"
+    ],
+    "Content/Payload/calderacoast.utm": [
+      63382392,
+      "addd8b5afd2de92a2a56fbf9397ddb42d488ab1010bc19c43046e82eaf15ccc8"
+    ],
+    "Content/Payload/calderaworks.utm": [
+      7880860,
+      "b5dde8e08577ea685d9fd4c34269a60eaf1eb39515b378e0b508ae662b8c0244"
+    ],
+    "Content/Payload/calderayard.utm": [
+      26414636,
+      "d37d12c82e1a29caf8d79e6939bcb628176ed82d88f83a07a9692da514cb743f"
+    ],
+    "Content/Payload/city.utm": [
+      15774148,
+      "3829d263920cc92bab02f8abceb01f8d47e243a511db4f6008c5b82e9ffffb1a"
+    ],
+    "Content/Payload/coast.utm": [
+      30126764,
+      "74726e4f720fdd2ede29357af529677c6ab3622cc7a8cad9af0e0d48c62f2124"
+    ],
+    "Content/Payload/fjordcoast.utm": [
+      47075760,
+      "68dd0d1937205b3f00076774b625c40e6b23ab42b6bd1e8cc615d669d3eb0944"
+    ],
+    "Content/Payload/fjordworks.utm": [
+      11732232,
+      "d9e135231f0481502bbb2fb9a2f34b80674155e61a53ffb43e9fdf0cd57c9ad9"
+    ],
+    "Content/Payload/fjordyard.utm": [
+      23934148,
+      "9ea95fd930a94a53edb830c526bd8445973991198edd555e78ad34519c75be87"
+    ],
+    "Content/Payload/helm1.utm": [
+      6962128,
+      "4cf72379490e955b676e51ef551838e2dfb2ac997b17d41e2ef8f7cc1121a6f0"
+    ],
+    "Content/Payload/helm2.utm": [
+      5631724,
+      "6e5f6bdc0e72d3faef977bc50f4ee4cdd8b595bb03e30ee835ec92dac579414f"
+    ],
+    "Content/Payload/helm3.utm": [
+      3530664,
+      "e6d5fb130024685c578e2e4a0966ab36d93961eeafe09551e1765c5c36a0f70f"
+    ],
+    "Content/Payload/hud.utg": [
+      7062760,
+      "fb406f4a1fb2864f21760574c3902492704a5a78f220ae2fdaa14fc3716f6f22"
+    ],
+    "Content/Payload/hydrophone.uta": [
+      50668944,
+      "739a97ed3c53c21b2bb02c21cc3d8f5d6953e5886ff01737b5e9172831dc9687"
+    ],
+    "Content/Payload/k01.uth": [
+      21185624,
+      "fd284dd4f6651d8d78da956a65af1c8ea5afa7363142aa51536ba4a2d6889177"
+    ],
+    "Content/Payload/k01.utm": [
+      31288964,
+      "699925fe27091a4667da412bfe2608dbf9c80121d6eed32e0a1c0a62b85b94ee"
+    ],
+    "Content/Payload/k02.uth": [
+      21890640,
+      "453500a187ad6cbfa36429e2dd5971c347819672a31409baff0a83a467718ab8"
+    ],
+    "Content/Payload/k02.utm": [
+      32914692,
+      "f869ceb50628068ba1bf619ac0614da13806464f798f3af96d8d997ef886cada"
+    ],
+    "Content/Payload/k03.uth": [
+      23906340,
+      "9dff162249b5f42010f967dcc377f5be3dbbc1baced13a9d7e1d9eb8a0e47993"
+    ],
+    "Content/Payload/k03.utm": [
+      36141816,
+      "3626216d19de93975b1dd80381c499e5bc556895f1ef4a5df0b680e77b4b06c8"
+    ],
+    "Content/Payload/m01.uth": [
+      51500236,
+      "6db89042aa48e9e8b8aecb03225148adaef27f450a55189808b370a56dfb45e2"
+    ],
+    "Content/Payload/m01.utm": [
+      58631396,
+      "c8143b2c8704a02b8f202b275a3575743878a52e6205fae2c13dc46e68627ac4"
+    ],
+    "Content/Payload/m02.uth": [
+      53921772,
+      "cf7b6d0394442b22dfa34f2296e869ee00e68cb056e2992f617eb4c772dcbad7"
+    ],
+    "Content/Payload/m02.utm": [
+      61111604,
+      "1ec5f1c76ae109ef51d78d190fd9ed7006ae3584383ce63f2e60583b8418283f"
+    ],
+    "Content/Payload/m03.uth": [
+      51954876,
+      "107e6b93934c1bc6a30fdd1e599d6f4d3b2b45a2a962d4cd011eab523dea62e0"
+    ],
+    "Content/Payload/m03.utm": [
+      56692556,
+      "089e060bdb8bf73b3525cdf86d23830194b292567d55332af7bb80aa301bd75f"
+    ],
+    "Content/Payload/portscale.utm": [
+      10158924,
+      "790c5986bb8b29e3353c395d23b95c0ada4c429fe8a41f3fc094013558aa2aeb"
+    ],
+    "Content/Payload/prints.utg": [
+      4194840,
+      "275e652a315b9349ca196a43e81fae0fa52618416d865e7d8afa12a9cbeb4f48"
+    ],
+    "Content/Payload/shore0.uth": [
+      4537876,
+      "7ac91ab66dfc4e9edd2785c4473d065056fe4fb05754349cc65b896a9829b30e"
+    ],
+    "Content/Payload/shore1.uth": [
+      6631920,
+      "98b06fbc710d6c03973eb0995fccf81317c26096d1e62761b0098ed64969ca4e"
+    ],
+    "Content/Payload/shore2.uth": [
+      8995444,
+      "3cafc36025a46fb54ab72243b5714b7201410c2d09e4ab42563b7ccc645cf645"
+    ],
+    "Content/Payload/stormworks.utm": [
+      22613008,
+      "8f30ca5d5950c224890b612d2ec1809b6822ef8747763cb87e37c94ea2d947b5"
+    ],
+    "Content/Payload/yard.utm": [
+      17534224,
+      "f6febf8ae23c2a1e35da61ad8cfb1427443cc0582285263408f77b7a4f1df8d2"
+    ]
+  }
+}

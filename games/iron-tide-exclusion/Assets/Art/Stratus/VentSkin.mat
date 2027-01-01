@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VentSkin
+  m_Shader: {fileID: 4800000, guid: c3706458b6618394cbf28c14c0e76728, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Enamel:
+        m_Texture: {fileID: 2800000, guid: 9b1a9c0240d5e4149a4d9b47e9c9ea9c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Footprint:
+        m_Texture: {fileID: 2800000, guid: 71372e6cc5b1e324d8281d106f9dfb8b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Stock:
+        m_Texture: {fileID: 2800000, guid: 19c8efa004bbb8f4e81d2d8e24fb5d50, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Traction:
+        m_Texture: {fileID: 2800000, guid: c1ad0b20532d5524388c5d3b460db595, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Wear:
+        m_Texture: {fileID: 2800000, guid: 68c15814848b5d94e8390afbbb3443eb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Bounce: 0.13
+    - _Flux: 0
+    - _Sink: 0
+    - _Soot: 0.87
+    - _WearRate: 1
+    m_Colors: []
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

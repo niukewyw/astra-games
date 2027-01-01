@@ -1,0 +1,369 @@
+/* Common window furniture. The workbench and the options sheet have their own scoped styles. */
+.watch-back, .watch-cover, .watch-rain {
+    position: absolute;
+    top: 0; bottom: 0; left: 0; right: 0;
+}
+.watch-back { background-color: #030a0f; overflow: hidden; }
+.watch-cover { background-color: rgba(5,14,21,.82); }
+.watch-art { position: absolute; background-size: 100% 100%; }
+.helios-menu { color: #f2f3ea; }
+.fleet-icon { width: 26px; height: 26px; flex-shrink: 0; }
+.menu-lane.wide { left: 6%; right: 6%; width: auto; top: 50px; bottom: 46px; }
+.wide .menu-head { height: 92px; margin-top: 0; }
+.wide .menu-title { font-size: 43px; height: 65px; color: #f2f3ea; letter-spacing: 3px; }
+.wide .menu-subtitle { height: 27px; font-size: 18px; color: #adc3c9; letter-spacing: 1px; }
+.wide .menu-body { margin-top: 22px; }
+.wide .menu-hint { height: 40px; font-size: 17px; }
+.wide .menu-keys { height: 30px; font-size: 16px; }
+
+.menu-lane.title-page { left: 6.5%; width: 434px; top: 94px; bottom: 50px; }
+.title-page .menu-head { height: 150px; }
+.title-page .menu-title { height: 108px; }
+.title-page .stencil { width: 434px; height: 105px; }
+.title-page .menu-subtitle {
+    height: 42px;
+    letter-spacing: 9px;
+    font-size: 19px;
+    -unity-font-style: bold;
+    color: #dddfd5;
+}
+.title-page .menu-body { margin-top: 54px; width: 400px; }
+.helios-menu .nav-command {
+    padding-left: 19px; padding-right: 23px;
+    height: 58px;
+    margin-bottom: 3px;
+    color: #e2ecec;
+    border-left-width: 3px;
+    border-left-color: rgba(175,201,207,.2);
+    background-color: rgba(5,15,21,.2);
+}
+.helios-menu .nav-command .command-label {
+    font-size: 23px;
+    letter-spacing: 2px;
+    margin-left: 20px;
+    padding-left: 0;
+}
+.helios-menu .nav-command .fleet-icon { color: #a8c1c6; }
+.nav-command .nav-arrow { opacity: 0; width: 19px; height: 19px; }
+.nav-command .command-meta { margin-right: 15px; font-size: 17px; letter-spacing: 1px; color: #83cfc7; }
+.helios-menu .nav-command.chosen { background-color: #ffab43; color: #091219; border-left-color: #ffcf7b; }
+.helios-menu .nav-command.chosen .fleet-icon,
+.helios-menu .nav-command.chosen .command-meta { color: #15202a; }
+.helios-menu .nav-command.chosen .nav-arrow { opacity: 1; }
+.helios-menu .nav-deploy, .helios-menu .nav-resume, .helios-menu .nav-launch { height: 66px; margin-bottom: 12px; }
+.helios-menu .nav-deploy .command-label, .helios-menu .nav-resume .command-label,
+.helios-menu .nav-launch .command-label { font-size: 26px; -unity-font-style: bold; }
+.helios-menu .nav-deploy, .helios-menu .nav-launch, .helios-menu .nav-resume {
+    background-color: rgba(30,59,65,.72);
+    border-left-color: #75d7cb;
+}
+.helios-menu .nav-quit { margin-top: 8px; }
+.title-page .menu-hint { color: #c8d9dc; font-size: 18px; height: 50px; }
+.title-page .menu-hint.error { color: #ffb967; }
+.key-list { flex-shrink: 0; flex-direction: row; align-items: center; height: 38px; }
+.helios-menu .key-mark {
+    border-width: 1px;
+    border-color: rgba(194,222,226,.64);
+    border-radius: 3px;
+    background-color: rgba(23,44,54,.78);
+    color: #f4f3e9;
+    min-width: 30px;
+    padding: 0 8px;
+    height: 26px;
+    font-size: 16px;
+    -unity-text-align: middle-center;
+}
+.helios-menu .key-meaning { font-size: 17px; color: #c5d3d4; margin-left: 9px; margin-right: 25px; }
+.scrim { background-color: rgba(1,6,11,.78); }
+.dialog {
+    width: 605px; padding: 30px 39px 34px;
+    background-color: #101e27; color: #fbf9ee;
+    border-top-width: 4px; border-top-color: #62e2d6;
+}
+.dialog.danger { border-top-color: #ffab43; }
+.dialog-strip { flex-direction: row; align-items: center; }
+.dialog-strip .fleet-icon { width: 36px; height: 36px; margin-right: 18px; color: #62e2d6; }
+.danger .dialog-strip .fleet-icon { color: #ffab43; }
+.dialog-title { font-size: 30px; }
+.helios-menu .dialog-copy { min-height: 75px; margin-top: 12px; margin-bottom: 26px; font-size: 21px; color: #d0dce0; }
+.helios-menu .dialog-actions .action { min-width: 153px; color: #ecf0e9; background-color: #172934; border-color: #435761; }
+.helios-menu .dialog-actions .action.chosen { background-color: #ffab43; color: #0b141b; border-color: #ffab43; }
+.helios-menu .dialog.danger .action.confirm.chosen { color: #170a07; background-color: #ff7059; border-color: #ff7059; }
+
+/* Zone chart */
+.helios-menu .menu-lane.chart {
+    left: 6%; right: 6%; top: 41px; bottom: 36px;
+    width: auto;
+}
+.chart .menu-head {
+    flex-direction: row;
+    height: 67px;
+    align-items: center;
+    margin-top: 0;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(184,213,223,.35);
+}
+.helios-menu .chart .menu-title { height: 62px; font-size: 39px; letter-spacing: 2px; }
+.helios-menu .chart .menu-subtitle {
+    border-left-width: 2px; border-left-color: #ffab43;
+    padding-left: 18px; margin-left: 23px;
+    font-size: 19px; letter-spacing: 2px; height: 30px; color: #d7e0df;
+}
+.helios-menu .page-back {
+    position: absolute;
+    right: 0; top: 5px;
+    width: 116px; height: 52px;
+    background-color: rgba(10,21,31,.79);
+    border-width: 1px; border-color: rgba(167,202,216,.46);
+    justify-content: center; color: #e7ece8;
+}
+.helios-menu .page-back .fleet-icon { width: 21px; height: 21px; }
+.helios-menu .back-text { font-size: 20px; margin-left: 13px; }
+.helios-menu .page-back.chosen { background-color: #ffab43; color: #0b141b; border-color: #ffab43; }
+.helios-menu .page-back:hover { border-color: #ffcd8d; }
+.chart .menu-body { margin-top: 28px; }
+.chart .menu-hint { height: 42px; font-size: 17px; color: #b1c6ce; }
+.chart .menu-hint.error { color: #ffb071; }
+.chart .briefing { width: 526px; }
+.region-name { height: 86px; flex-direction: row; align-items: center; }
+.helios-menu .region-id {
+    width: 56px; height: 48px;
+    -unity-text-align: middle-center; -unity-font-style: bold;
+    font-size: 29px; color: #ffba62; border-width: 2px; border-color: #ffab43; margin-right: 19px;
+}
+.helios-menu .region-heading {
+    height: 86px; font-size: 57px; color: #f6f6ed; -unity-font-style: bold; letter-spacing: 2px;
+}
+.helios-menu .region-terrain { height: 37px; font-size: 21px; color: #c3dcdf; margin-bottom: 10px; }
+.dispatch-group { margin-top: 11px; }
+.helios-menu .dispatch-label { height: 34px; font-size: 18px; letter-spacing: 2px; color: #d1dfe0; }
+.dispatch-options { flex-direction: row; justify-content: space-between; height: 57px; align-items: center; }
+.helios-menu .dispatch-option {
+    height: 52px; width: 32.1%; background-color: rgba(16,35,45,.88);
+    color: #dce8e9; justify-content: center;
+    border-width: 1px; border-color: #42606c;
+}
+.helios-menu .dispatch-option .fleet-icon { width: 24px; height: 24px; }
+.helios-menu .dispatch-name { font-size: 20px; margin-left: 9px; }
+.helios-menu .dispatch-option.picked {
+    background-color: #e8f2eb; color: #102025; border-color: #e8f2eb; -unity-font-style: bold;
+}
+.helios-menu .chosen .dispatch-option.picked { background-color: #ffab43; border-color: #ffab43; }
+.helios-menu .dispatch-option:hover { border-color: #ffbf6f; border-width: 2px; }
+.rank { flex-direction: row; align-items: flex-end; height: 18px; }
+.rank-tick { margin-right: 3px; background-color: #5b727d; width: 5px; }
+.rank-tick.lit { background-color: #dce8e9; }
+.picked .rank-tick { background-color: rgba(17,40,44,.24); }
+.picked .rank-tick.lit { background-color: #102025; }
+.helios-menu .dispatch-copy {
+    font-size: 18px; color: #b9cdd2; white-space: normal;
+    height: 53px; padding-top: 7px; -unity-text-align: upper-left;
+}
+.history-line { flex-direction: row; align-items: center; height: 44px; margin-top: 4px; }
+.history-line .fleet-icon { width: 23px; height: 23px; color: #f0bc74; }
+.helios-menu .prior-record { font-size: 18px; margin-left: 11px; color: #e6d7bb; }
+.helios-menu .chart .nav-launch {
+    position: absolute; right: 0; bottom: 169px;
+    background-color: rgba(9,29,35,.96); color: #d5f2ee;
+    width: 365px; height: 70px; margin-bottom: 0;
+    border-color: #83cfc7; border-width: 2px;
+}
+.helios-menu .chart .nav-launch.chosen { background-color: #ffab43; border-color: #ffab43; color: #0b141b; }
+.helios-menu .chart .nav-launch .command-meta { font-size: 18px; letter-spacing: 1px; }
+.chart-strip {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 143px; flex-direction: row; justify-content: space-between; align-items: flex-end;
+}
+.helios-menu .chart-strip .destination {
+    width: 15.95%;
+    height: 140px; flex-direction: column; align-items: stretch; overflow: hidden;
+    border-width: 2px; border-color: #3a505b;
+    background-color: #10212b;
+}
+.destination .thumbnail { flex-grow: 1; background-size: cover; background-position: center; opacity: .88; }
+.destination .destination-name { flex-direction: row; height: 43px; align-items: center; justify-content: center; }
+.helios-menu .destination .destination-title { font-size: 20px; color: #f0f2ea; }
+.helios-menu .destination .destination-index { margin-right: 10px; font-size: 16px; color: #9eb8bf; }
+.destination .destination-check {
+    position: absolute; display: none;
+    right: 0; top: 0; height: 28px; width: 32px;
+    align-items: center; justify-content: center;
+    background-color: #ffab43; color: #0b141b;
+}
+.destination .destination-check .fleet-icon { width: 21px; height: 21px; }
+.destination.picked .destination-check { display: flex; }
+.helios-menu .chart-strip .destination.picked {
+    border-color: #ffab43; background-color: #ffab43;
+}
+.helios-menu .chart-strip.chosen .destination.picked { height: 148px; border-width: 3px; }
+.helios-menu .chart-strip .destination.picked .destination-title,
+.helios-menu .chart-strip .destination.picked .destination-index { -unity-font-style: bold; color: #0b151b; }
+.helios-menu .destination:hover { border-color: #ffd99d; }
+.destination:hover .thumbnail, .destination.picked .thumbnail { opacity: 1; }
+
+.results-table {
+    position: absolute; top: 10px; right: 0; width: 48%; max-width: 765px;
+    padding: 17px 21px 15px;
+    background-color: rgba(7,19,28,.95);
+    border-top-width: 2px; border-top-color: #79d5cd;
+}
+.results-table .records-line { flex-direction: row; align-items: center; justify-content: space-between; }
+.helios-menu .results-table .column {
+    width: 25.6%; font-size: 17px; height: 40px;
+    color: #b8cdd2; -unity-text-align: middle-center;
+}
+.helios-menu .results-table .category { font-size: 17px; width: 21%; color: #e2eeed; }
+.helios-menu .records-title { font-size: 23px; color: #f0f1e7; height: 37px; -unity-font-style: bold; }
+.helios-menu .records-rate { font-size: 18px; color: #80dacf; }
+.helios-menu .results-table .personal-best {
+    background-color: #142733; color: #9db5bf;
+    flex-direction: column; justify-content: center;
+    height: 68px; width: 25.6%; margin-bottom: 5px; border-width: 1px; border-color: #162d39;
+}
+.record-points { font-size: 18px; -unity-font-style: bold; }
+.record-time { font-size: 16px; }
+.helios-menu .personal-best.cleared { color: #80e3d8; }
+.helios-menu .personal-best.picked { color: #ffca83; border-color: #ffab43; background-color: #34291b; }
+.helios-menu .personal-best:hover { border-color: #e3eee8; }
+.helios-menu .records-legend { height: 32px; font-size: 16px; color: #b3cad0; }
+
+
+/* In-match actions and debrief */
+.round-veil {
+    position: absolute; top: 0; bottom: 0; left: 0; right: 0;
+    background-color: rgba(4,14,21,.46);
+}
+.helios-menu .menu-lane.round-menu { left: 6.5%; width: 423px; bottom: 54px; top: 89px; }
+.round-menu .menu-title { font-size: 57px; height: 87px; }
+.round-menu .menu-subtitle { font-size: 20px; color: #c0d2db; }
+.round-menu .menu-body { margin-top: 57px; }
+.round-menu .menu-hint { font-size: 18px; height: 52px; }
+.round-menu.finished .menu-body { margin-top: 28px; }
+.helios-menu .finished .nav-retry { height: 69px; margin-top: 53px; margin-bottom: 14px; }
+.outcome { height: 54px; align-items: center; flex-direction: row; color: #62e2d6; }
+.outcome.lost { color: #ff926d; }
+.outcome .fleet-icon { width: 31px; height: 31px; margin-right: 15px; }
+.outcome-tag { font-size: 25px; -unity-font-style: bold; }
+.round-best { font-size: 21px; color: #ffc66a; height: 43px; }
+.helios-menu .round-error { font-size: 18px; white-space: normal; color: #ff9d83; }
+.round-sheet {
+    position: absolute;
+    top: 147px; right: 6.5%;
+    width: 46%; max-width: 594px;
+    padding: 26px 34px 22px;
+    background-color: rgba(6,19,27,.93);
+    border-top-width: 3px; border-top-color: #6ecfc9;
+}
+.round-sheet.finished { top: 125px; border-top-color: #ffab43; }
+.summary-head {
+    height: 54px; flex-direction: row; align-items: center;
+    border-bottom-width: 1px; border-bottom-color: #3f555f; padding-bottom: 14px;
+}
+.summary-head .fleet-icon { color: #79e0d2; width: 31px; height: 31px; }
+.round-sheet.finished .fleet-icon { color: #ffbc63; }
+.helios-menu .summary-caption { flex-grow: 1; font-size: 26px; -unity-font-style: bold; margin-left: 15px; letter-spacing: 2px; }
+.elapsed { font-size: 23px; letter-spacing: 2px; color: #c4d9e1; }
+.score-total { height: 101px; align-items: center; flex-direction: row; }
+.earned { color: #fff4e1; font-size: 62px; -unity-font-style: bold; }
+.helios-menu .point-unit { font-size: 21px; color: #ffc57b; margin-left: 12px; margin-top: 22px; flex-grow: 1; }
+.no-bonus { font-size: 17px; color: #ebb195; }
+.mission-numbers {
+    flex-direction: row; height: 98px;
+    border-bottom-width: 1px; border-bottom-color: #3f555f;
+}
+.mission-field { width: 33%; }
+.helios-menu .field-name { height: 29px; font-size: 18px; color: #b8cfd7; }
+.helios-menu .field-count { height: 48px; font-size: 31px; color: #f6f8ee; -unity-font-style: bold; }
+.score-detail { margin-top: 12px; margin-bottom: 13px; }
+.score-row { height: 41px; flex-direction: row; align-items: center; }
+.row-name { flex-grow: 1; font-size: 19px; color: #cbdadc; }
+.row-points { font-size: 21px; color: #f3e9d7; }
+.helios-menu .next-time {
+    font-size: 18px; white-space: normal; color: #d7e6ea;
+    border-left-width: 3px; border-left-color: #fdb966;
+    padding: 7px 14px; margin-top: 20px; margin-bottom: 17px;
+    background-color: rgba(56,87,99,.31);
+}
+.helios-menu .summary-foot { height: 49px; border-top-width: 1px; border-top-color: #3f555f; padding-top: 12px; font-size: 18px; color: #afc7d0; }
+.helios-menu .summary-progress { height: 73px; font-size: 31px; padding-top: 14px; -unity-font-style: bold; }
+.helios-menu .summary-goal { white-space: normal; min-height: 40px; font-size: 20px; color: #cbdcdc; }
+.status-line { height: 77px; align-items: center; flex-direction: row; justify-content: space-between; }
+.summary-life { font-size: 21px; color: #6ee0d6; -unity-font-style: bold; }
+.summary-kills { font-size: 21px; }
+.summary-points { font-size: 21px; color: #ffc878; }
+.round-storage { border-top-width: 1px; border-top-color: #3f555f; padding-top: 13px; padding-bottom: 13px; }
+.gun-state { height: 54px; flex-direction: row; align-items: center; }
+.gun-state .archive-mark { width: 65px; height: 27px; }
+.gun-state { color: #b9cdd4; }
+.gun-state.hot { color: #ffbc65; }
+.helios-menu .gun-name { margin-left: 15px; flex-grow: 1; font-size: 21px; }
+.gun-stock { font-size: 22px; }
+
+
+/* Handbook navigation and live bindings */
+.helios-menu .field-manual .menu-body { flex-direction: row; }
+.helios-menu .field-manual { max-width: 1550px; }
+.manual-contents { width: 273px; flex-shrink: 0; }
+.helios-menu .reading {
+    height: 52px; margin-bottom: 5px;
+    border-left-width: 3px; border-left-color: #35515e;
+    background-color: rgba(11,28,39,.9);
+    color: #dfefee;
+}
+.helios-menu .reading.reading-now { background-color: #284650; border-left-color: #62e2d6; }
+.helios-menu .reading.chosen { background-color: #ffab43; color: #0b141b; border-left-color: #ffcc88; }
+.helios-menu .manual-index { font-size: 16px; letter-spacing: 1px; width: 45px; margin-left: 16px; color: #91b7c6; }
+.chapter-title { font-size: 20px; }
+.helios-menu .chosen .manual-index { color: #744417; }
+.helios-menu .chosen .chapter-title { -unity-font-style: bold; }
+.lesson {
+    flex-grow: 1; flex-basis: 0; margin-left: 27px;
+    background-color: rgba(9,24,34,.94);
+    padding: 0 28px 18px; border-top-width: 2px; border-top-color: #61cec7;
+}
+.lesson-head { flex-direction: row; height: 102px; align-items: center; }
+.lesson-title { flex-grow: 1; font-size: 32px; -unity-font-style: bold; color: #f5f5e9; }
+.tactic-sketch { width: 208px; height: 78px; flex-shrink: 0; }
+.region-set { font-size: 23px; color: #ffbc64; letter-spacing: 2px; }
+.lesson-line {
+    border-top-width: 1px; border-top-color: #364954;
+    flex-direction: row; align-items: center; flex-grow: 1; flex-basis: 0;
+}
+.lesson-action { width: 195px; flex-shrink: 0; }
+.helios-menu .lesson-name { font-size: 21px; color: #86e4d7; height: 31px; -unity-font-style: bold; }
+.lesson-keys { flex-direction: row; margin-top: 5px; align-items: center; flex-wrap: wrap; max-width: 183px; }
+.helios-menu .lesson-key {
+    min-width: 29px; height: 27px; padding: 0 7px; margin-right: 6px; margin-bottom: 1px;
+    border-width: 1px; border-color: #7c9eab; border-radius: 3px;
+    background-color: #20343f; color: #e9f2f1; font-size: 16px;
+    -unity-text-align: middle-center;
+}
+.helios-menu .lesson-text {
+    color: #e4eded; font-size: 20px; white-space: normal; flex-grow: 1; flex-basis: 0;
+}
+.lesson-location .lesson-action { width: 122px; }
+.lesson-photo { width: 27%; height: 112px; margin-right: 23px; background-size: cover; background-position: center; }
+.helios-menu .field-manual .menu-hint { font-size: 18px; color: #d0e1e5; }
+
+
+/* Travel between zones */
+.travel {
+    position: absolute; left: 0; top: 0; bottom: 0; right: 0;
+    background-color: #061018; background-size: cover; background-position: center;
+}
+.arrival { position: absolute; left: 7%; top: 115px; }
+.arrival-line { flex-direction: row; align-items: center; height: 46px; }
+.arrival-line .fleet-icon { width: 32px; height: 32px; color: #ffae4a; margin-right: 16px; }
+.arrival-id { font-size: 22px; color: #ffc575; -unity-font-style: bold; letter-spacing: 3px; }
+.arrival-title { font-size: 72px; height: 114px; letter-spacing: 6px; -unity-font-style: bold; }
+.arrival-terrain { color: #dfebe9; font-size: 22px; letter-spacing: 2px; }
+.arrival-band {
+    position: absolute; left: 0; bottom: 0; right: 0; height: 231px; padding-left: 7%;
+    background-color: rgba(4,15,22,.95); padding-top: 32px;
+    border-top-color: rgba(207,229,230,.35); border-top-width: 1px;
+}
+.arrival-mode { color: #e9f5eb; -unity-font-style: bold; font-size: 26px; letter-spacing: 3px; }
+.helios-menu .arrival-level { color: #6ce5d9; margin-left: 25px; border-left-color: #638490; border-left-width: 1px; padding-left: 20px; font-size: 22px; }
+.arrival-task { color: #e1ece9; font-size: 23px; height: 52px; }
+.arrival-advice { color: #b1c8d5; font-size: 20px; height: 42px; }

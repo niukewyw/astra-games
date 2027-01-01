@@ -1,0 +1,284 @@
+{
+  "studies": [
+    {
+      "mesh": "Corolla",
+      "signature": "8dde9220691d357af86dc0c990179269b23f71466cb03069a7b1be8ec65023a6",
+      "vertices": 10322,
+      "triangles": 20308,
+      "parts": 84,
+      "crossings": [],
+      "minimum_m2": 3.3283582476024166e-08
+    },
+    {
+      "mesh": "Dace",
+      "signature": "fa27d5f9ddc3ed968b69cdc3b28b69ac0bf9446e2e1b47ef66d7157c6791b21d",
+      "vertices": 2880,
+      "triangles": 5184,
+      "parts": 144,
+      "crossings": [],
+      "minimum_m2": 4.539624414447334e-06
+    }
+  ],
+  "swimmers": [
+    {
+      "place": {
+        "x": -26.66269,
+        "y": 24.51285,
+        "z": 43.0
+      },
+      "radius": 2.633079280683781,
+      "yaw": -8.71,
+      "phase": 0.191,
+      "tint": 0,
+      "source": "Sunward drifter",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 31.85475,
+        "y": 21.05175,
+        "z": 71.0
+      },
+      "radius": 1.747135655810818,
+      "yaw": 183.0,
+      "phase": 0.357,
+      "tint": 1,
+      "source": "Outer shelf",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 17.87479,
+        "y": 13.7352,
+        "z": 58.0
+      },
+      "radius": 1.1481114721383634,
+      "yaw": 161.0,
+      "phase": 0.911,
+      "tint": 1,
+      "source": "Lower shelf",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": -52.0,
+        "y": 11.18,
+        "z": -13.21
+      },
+      "radius": 2.17,
+      "yaw": 29.0,
+      "phase": 0.21,
+      "tint": 0,
+      "source": "Periphery 0",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": -46.0,
+        "y": 8.183,
+        "z": -22.0
+      },
+      "radius": 1.01,
+      "yaw": 32.0,
+      "phase": 0.524,
+      "tint": 1,
+      "source": "Periphery 1",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 66.0,
+        "y": 16.832,
+        "z": -12.819
+      },
+      "radius": 4.039,
+      "yaw": 204.0,
+      "phase": 0.838,
+      "tint": 0,
+      "source": "Periphery 2",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 51.0,
+        "y": 13.407,
+        "z": -29.17
+      },
+      "radius": 2.752,
+      "yaw": 145.0,
+      "phase": 0.1519999999999999,
+      "tint": 1,
+      "source": "Periphery 3",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": -18.0,
+        "y": 36.0,
+        "z": 52.0
+      },
+      "radius": 3.324,
+      "yaw": 24.0,
+      "phase": 0.46599999999999997,
+      "tint": 0,
+      "source": "Periphery 4",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 17.0,
+        "y": 29.044,
+        "z": 43.0
+      },
+      "radius": 1.33,
+      "yaw": 94.0,
+      "phase": 0.78,
+      "tint": 1,
+      "source": "Periphery 5",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": 36.0,
+        "y": 33.836,
+        "z": 31.0
+      },
+      "radius": 1.39,
+      "yaw": 133.0,
+      "phase": 0.09399999999999986,
+      "tint": 0,
+      "source": "Periphery 6",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": -8.0,
+        "y": 29.364,
+        "z": -48.0
+      },
+      "radius": 2.884,
+      "yaw": 27.0,
+      "phase": 0.4079999999999999,
+      "tint": 1,
+      "source": "Periphery 7",
+      "part": "Corolla"
+    },
+    {
+      "place": {
+        "x": -20.41206,
+        "y": 6.55802,
+        "z": 46.0
+      },
+      "radius": 0.588,
+      "yaw": 23.0,
+      "phase": 0.0,
+      "tint": 0,
+      "source": "School 0",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": 13.21986,
+        "y": 5.5745,
+        "z": 41.0
+      },
+      "radius": 0.682,
+      "yaw": 194.0,
+      "phase": 0.204,
+      "tint": 0,
+      "source": "School 1",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": -22.06732,
+        "y": 12.01043,
+        "z": 74.0
+      },
+      "radius": 0.926,
+      "yaw": 178.0,
+      "phase": 0.408,
+      "tint": 0,
+      "source": "School 2",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": 43.48055,
+        "y": 28.17448,
+        "z": 79.0
+      },
+      "radius": 0.773,
+      "yaw": 6.0,
+      "phase": 0.612,
+      "tint": 0,
+      "source": "School 3",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": -51.0,
+        "y": 3.771,
+        "z": 1.668
+      },
+      "radius": 0.912,
+      "yaw": 114.0,
+      "phase": 0.914,
+      "tint": 0,
+      "source": "Current 0",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": -54.0,
+        "y": 7.811,
+        "z": -16.11
+      },
+      "radius": 1.465,
+      "yaw": 108.0,
+      "phase": 0.7170000000000001,
+      "tint": 0,
+      "source": "Current 1",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": 39.0,
+        "y": 6.337,
+        "z": 4.03
+      },
+      "radius": 0.751,
+      "yaw": -67.0,
+      "phase": 0.52,
+      "tint": 0,
+      "source": "Current 2",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": 56.0,
+        "y": 11.244,
+        "z": -10.819
+      },
+      "radius": 1.024,
+      "yaw": -83.0,
+      "phase": 0.32300000000000006,
+      "tint": 0,
+      "source": "Current 3",
+      "part": "Dace"
+    },
+    {
+      "place": {
+        "x": -13.715,
+        "y": 10.608,
+        "z": 52.0
+      },
+      "radius": 1.087,
+      "yaw": 8.0,
+      "phase": 0.126,
+      "tint": 0,
+      "source": "Current 4",
+      "part": "Dace"
+    }
+  ]
+}

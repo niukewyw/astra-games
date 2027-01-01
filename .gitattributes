@@ -1,0 +1,17 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.uasset binary
+*.obj text
+games/iron-tide-exclusion/Assets/**/*.meta linguist-generated
+games/iron-tide-exclusion/Assets/**/*.prefab linguist-generated
+games/iron-tide-exclusion/Assets/**/*.mat linguist-generated
+games/windbell-isle/src/meshdata.ts linguist-generated
+tools/assets/*.json linguist-generated

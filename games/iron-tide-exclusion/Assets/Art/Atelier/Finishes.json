@@ -1,0 +1,164 @@
+{
+  "coatings": [
+    {
+      "name": "Case_Olive",
+      "color": "#565745",
+      "map": "Baked",
+      "metal": 0.31,
+      "gloss": 0.48,
+      "wear": 0.76,
+      "depth": 0.78,
+      "lit": 0
+    },
+    {
+      "name": "Case_Strut",
+      "color": "#44443B",
+      "map": "Baked",
+      "metal": 0.43,
+      "gloss": 0.5,
+      "wear": 0.65,
+      "depth": 0.71,
+      "lit": 0
+    },
+    {
+      "name": "Case_Neoprene",
+      "color": "#1C2120",
+      "map": "Baked",
+      "metal": 0.05,
+      "gloss": 0.29,
+      "wear": 0.04,
+      "depth": 1.4,
+      "lit": 0
+    },
+    {
+      "name": "Case_Graphite",
+      "color": "#303333",
+      "map": "Sheared",
+      "metal": 0.72,
+      "gloss": 0.54,
+      "wear": 0.58,
+      "depth": 0.98,
+      "lit": 0
+    },
+    {
+      "name": "Case_Nickel",
+      "color": "#A69F8E",
+      "map": "Sheared",
+      "metal": 0.9,
+      "gloss": 0.72,
+      "wear": 0.28,
+      "depth": 0.81,
+      "lit": 0
+    },
+    {
+      "name": "Case_Steel",
+      "color": "#6E706B",
+      "map": "Sheared",
+      "metal": 0.85,
+      "gloss": 0.62,
+      "wear": 0.75,
+      "depth": 1.03,
+      "lit": 0
+    },
+    {
+      "name": "Case_Foam",
+      "color": "#353731",
+      "map": "Foam",
+      "metal": 0,
+      "gloss": 0.18,
+      "wear": 0,
+      "depth": 1.76,
+      "lit": 0
+    },
+    {
+      "name": "Case_Lining",
+      "color": "#232724",
+      "map": "Foam",
+      "metal": 0,
+      "gloss": 0.21,
+      "wear": 0,
+      "depth": 1.78,
+      "lit": 0
+    },
+    {
+      "name": "Case_Web",
+      "color": "#605C47",
+      "map": "Herringbone",
+      "metal": 0,
+      "gloss": 0.26,
+      "wear": 0,
+      "depth": 1.16,
+      "lit": 0
+    },
+    {
+      "name": "Case_Rust",
+      "color": "#AA4324",
+      "map": "Baked",
+      "metal": 0.18,
+      "gloss": 0.43,
+      "wear": 0.82,
+      "depth": 0.87,
+      "lit": 0
+    },
+    {
+      "name": "Case_Saffron",
+      "color": "#D99739",
+      "map": "Baked",
+      "metal": 0.26,
+      "gloss": 0.49,
+      "wear": 0.76,
+      "depth": 0.94,
+      "lit": 0
+    },
+    {
+      "name": "Case_Chalk",
+      "color": "#B8B49D",
+      "map": "Baked",
+      "metal": 0.11,
+      "gloss": 0.28,
+      "wear": 0.52,
+      "depth": 0.94,
+      "lit": 0
+    },
+    {
+      "name": "Case_Brass",
+      "color": "#AF743B",
+      "map": "Sheared",
+      "metal": 0.88,
+      "gloss": 0.68,
+      "wear": 0.26,
+      "depth": 0.76,
+      "lit": 0
+    },
+    {
+      "name": "Case_Deck",
+      "color": "#373C3C",
+      "map": "Sheared",
+      "metal": 0.67,
+      "gloss": 0.51,
+      "wear": 0.61,
+      "depth": 1.12,
+      "lit": 0
+    },
+    {
+      "name": "Case_Task",
+      "color": "#FFF0DC",
+      "map": "Baked",
+      "metal": 0,
+      "gloss": 0.62,
+      "wear": 0,
+      "depth": 0.3,
+      "lit": 3.4
+    },
+    {
+      "name": "Case_Signal",
+      "color": "#FF811D",
+      "map": "Baked",
+      "metal": 0,
+      "gloss": 0.61,
+      "wear": 0,
+      "depth": 0.39,
+      "lit": 1.9
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "horizon-flight",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node tools/flight-check.mjs && node tools/test.mjs",
+    "lap": "node tools/build.mjs --qa && node tools/lap.mjs ultra"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "esbuild": "0.25.10",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3"
+  }
+}

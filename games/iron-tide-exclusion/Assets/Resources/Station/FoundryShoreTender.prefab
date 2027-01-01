@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7732002600478175451
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3533595011520850319}
+  m_Layer: 0
+  m_Name: FoundryShoreTender
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3533595011520850319
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7732002600478175451}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5421009562993922077}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &5526464319715473398
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3533595011520850319}
+    m_Modifications:
+    - target: {fileID: -8728330879245350210, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdcf99811f7a8ae4684eba04666cb411, type: 2}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8431996202209163577, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc7f4053ee6e36d4db54404a5d810435, type: 2}
+    - target: {fileID: -5777798405857569620, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d6f4815bb01142349a7e618217cf39f4, type: 2}
+    - target: {fileID: -5716970901052761280, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 49a95e90da5e3f04394ef2f1d49fcc6c, type: 2}
+    - target: {fileID: -4781966392044472712, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bf725a328e8ee254cbef6661ccbbdba3, type: 2}
+    - target: {fileID: -3351454360261598358, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 01257754aebafaa418e89eafa14c3f2c, type: 2}
+    - target: {fileID: -2849790180962899039, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b51f752e0803be14989d70daac57e9c7, type: 2}
+    - target: {fileID: -408435408913566424, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bb138575a7b266548a09c7f9eb08f8ad, type: 2}
+    - target: {fileID: 919132149155446097, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: m_Name
+      value: FoundryShoreTender_Model
+      objectReference: {fileID: 0}
+    - target: {fileID: 3556031931204088077, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 55cfe12c935213942aefe54c2f53c486, type: 2}
+    - target: {fileID: 7458146440407988006, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3daeb57afa99d6844b43d916f24790ef, type: 2}
+    - target: {fileID: 7581522454106821666, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f7f43958148cd8a48b28496200ae973f, type: 2}
+    - target: {fileID: 8333648907188084022, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: df0ecdc8bb6e60a40b0a5cd54bcd543a, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+--- !u!4 &5421009562993922077 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 36e891ebc94927b46a949eec85bf9241, type: 3}
+  m_PrefabInstance: {fileID: 5526464319715473398}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d4290d14d087a41ab864d2e653d751, type: 3}
+  m_Name: TideProfile
+  m_EditorClassIdentifier: IronTideExclusion.Runtime::TideProfile
+  restSeconds: 3.25
+  warningSeconds: 1.68
+  releaseSeconds: 2.12
+  jetDamage: 12
+  jetDamageInterval: 0.53
+  inhibitSeconds: 6
+  inhibitRange: 10.6
+  cycleSpread: 2.45
+  openSeconds: 0.68
+  holdSeconds: 8.5
+  closeSeconds: 0.61
+  riseSeconds: 4.1
+  gateSeconds: 0.81
+  ringRange: 10.8
+  tolerance: 30
+  lowSpeed: 13
+  highSpeed: -19

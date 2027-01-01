@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &311100087434487329
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2772334677571579976}
+  m_Layer: 0
+  m_Name: FoundryMineKnife
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2772334677571579976
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 311100087434487329}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6901074416641148452}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &6363361849266921935
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2772334677571579976}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7403322881805311189, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc7f4053ee6e36d4db54404a5d810435, type: 2}
+    - target: {fileID: -7403322881805311189, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d6f4815bb01142349a7e618217cf39f4, type: 2}
+    - target: {fileID: -7403322881805311189, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bf725a328e8ee254cbef6661ccbbdba3, type: 2}
+    - target: {fileID: -7403322881805311189, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f7f43958148cd8a48b28496200ae973f, type: 2}
+    - target: {fileID: -6697162128999327317, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3daeb57afa99d6844b43d916f24790ef, type: 2}
+    - target: {fileID: -6327504639082003839, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f7f43958148cd8a48b28496200ae973f, type: 2}
+    - target: {fileID: -4289768077464592946, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: df0ecdc8bb6e60a40b0a5cd54bcd543a, type: 2}
+    - target: {fileID: 919132149155446097, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: m_Name
+      value: FoundryMineKnife_Model
+      objectReference: {fileID: 0}
+    - target: {fileID: 1999645613543931456, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc7f4053ee6e36d4db54404a5d810435, type: 2}
+    - target: {fileID: 4313768758485019286, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d6f4815bb01142349a7e618217cf39f4, type: 2}
+    - target: {fileID: 6394501299713105943, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bf725a328e8ee254cbef6661ccbbdba3, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+--- !u!4 &6901074416641148452 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6abb78d5757079048a47d9da39f0ad56, type: 3}
+  m_PrefabInstance: {fileID: 6363361849266921935}
+  m_PrefabAsset: {fileID: 0}

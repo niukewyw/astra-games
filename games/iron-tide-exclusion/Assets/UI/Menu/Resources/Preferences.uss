@@ -1,0 +1,261 @@
+/* This sheet lives on the active settings lane, never on the shared menu root. */
+.helios-menu .menu-lane.wide.preferences {
+    left: 6%;
+    right: 6%;
+    top: 50px;
+    bottom: 46px;
+    width: auto;
+    max-width: 1460px;
+}
+.helios-menu .preferences .menu-body { margin-top: 22px; }
+.helios-menu .preferences .tabs {
+    height: 48px;
+    flex-shrink: 0;
+    margin-bottom: 16px;
+    flex-direction: row;
+    background-color: rgba(11, 20, 27, .91);
+}
+.helios-menu .preferences .tab {
+    height: 48px;
+    flex-basis: 0;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    border-bottom-width: 2px;
+    border-bottom-color: #334651;
+    color: #C6D5DA;
+}
+.helios-menu .preferences .tab-label { font-size: 21px; }
+.helios-menu .preferences .tab:hover { background-color: #253947; }
+.helios-menu .preferences .tab.active {
+    border-bottom-color: #FFAB43;
+    border-bottom-width: 4px;
+    color: #FFAB43;
+    background-color: #322B21;
+}
+.helios-menu .preferences .tab.active .tab-label { color: #FFAB43; -unity-font-style: bold; }
+
+.preferences .pref-panel {
+    flex-direction: row;
+    align-items: stretch;
+    height: 462px;
+    flex-shrink: 0;
+}
+.preferences .pref-rows { width: 60%; flex-shrink: 0; }
+.helios-menu .preferences .option {
+    height: 66px;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 21px;
+    padding-right: 15px;
+    border-left-width: 0;
+    border-bottom-width: 1px;
+    border-bottom-color: #30404B;
+    background-color: rgba(11, 20, 27, .93);
+}
+.helios-menu .preferences .movement .option { height: 42px; }
+.helios-menu .preferences .combat .option { height: 46px; }
+.helios-menu .preferences .tools .option { height: 56px; }
+.helios-menu .preferences .option .option-name { flex-grow: 1; font-size: 21px; color: #F2F3EA; }
+.helios-menu .preferences .option .option-value {
+    min-width: 0;
+    font-size: 21px;
+    color: #F2F3EA;
+    -unity-text-align: middle-center;
+}
+.helios-menu .preferences .option.modified .option-value { color: #FFCA86; }
+.helios-menu .preferences .option.chosen {
+    background-color: #FFAB43;
+    border-bottom-color: #FFAB43;
+}
+.helios-menu .preferences .option.chosen .option-name,
+.helios-menu .preferences .option.chosen .option-value { color: #0B141B; -unity-font-style: bold; }
+.helios-menu .preferences .level {
+    margin: 0 6px;
+    width: 42px;
+    height: 40px;
+    justify-content: center;
+    background-color: #203340;
+}
+.helios-menu .preferences .option .level:hover { background-color: #395061; }
+.helios-menu .preferences .option.chosen .level { background-color: rgba(11, 20, 27, .12); }
+.helios-menu .preferences .option.chosen .level:hover { background-color: rgba(11, 20, 27, .25); }
+.helios-menu .preferences .level .menu-chevron { margin-left: 0; color: #DCE9E7; }
+.helios-menu .preferences .chosen .level .menu-chevron { color: #0B141B; }
+.helios-menu .preferences .cycle-center { width: 174px; height: 44px; justify-content: center; }
+.helios-menu .preferences .swatch { width: 22px; height: 22px; margin-right: 17px; border-color: #D5DDDC; }
+.helios-menu .preferences .chosen .swatch { border-color: #0B141B; }
+.helios-menu .preferences .option .numeric { width: 78px; -unity-text-align: middle-right; }
+.helios-menu .preferences .rail { margin: 0 12px; width: 35%; height: 42px; justify-content: center; }
+.helios-menu .preferences .rail-track { height: 6px; background-color: #425563; }
+.helios-menu .preferences .rail-fill { height: 6px; background-color: #62E2D6; }
+.helios-menu .preferences .rail-handle {
+    position: absolute;
+    width: 10px;
+    height: 24px;
+    right: -5px;
+    top: -9px;
+    background-color: #F2F3EA;
+}
+.helios-menu .preferences .option.chosen .rail-track { background-color: rgba(11, 20, 27, .26); }
+.helios-menu .preferences .option.chosen .rail-fill,
+.helios-menu .preferences .option.chosen .rail-handle { background-color: #0B141B; }
+.helios-menu .preferences .option .keycap {
+    width: 209px;
+    height: 34px;
+    border-width: 1px;
+    border-bottom-width: 3px;
+    border-color: #516672;
+    border-radius: 3px;
+    justify-content: center;
+    background-color: #20313E;
+}
+.helios-menu .preferences .keycap .option-value { font-size: 19px; }
+.helios-menu .preferences .option.modified .keycap { border-color: #FFAB43; }
+.helios-menu .preferences .option.chosen .keycap { background-color: #0B141B; border-color: #0B141B; }
+.helios-menu .preferences .option.chosen .keycap .option-value { color: #F2F3EA; }
+.helios-menu .preferences .option .keycap .option-value.long-key { font-size: 16px; }
+
+/* One contextual illustration on the right, with text and controls left in the same reading order. */
+.helios-menu .preferences .pref-info {
+    margin-left: 3%;
+    width: 37%;
+    padding: 15px 26px 11px 26px;
+    background-color: rgba(11, 20, 27, .96);
+    border-top-width: 2px;
+    border-top-color: #425765;
+}
+.helios-menu .preferences .pref-title {
+    height: 40px;
+    font-size: 25px;
+    color: #F2F3EA;
+    -unity-font-style: bold;
+}
+.preferences .pref-drawing { height: 208px; align-items: center; justify-content: center; flex-shrink: 0; }
+.preferences .pref-drawing.summary { height: 92px; }
+.preferences .pref-diagram { width: 280px; height: 200px; }
+.helios-menu .preferences .pref-readout {
+    height: 46px;
+    font-size: 26px;
+    color: #FFBD66;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+.helios-menu .preferences .pref-readout.long-key { font-size: 20px; }
+.helios-menu .preferences .pref-readout.standalone {
+    align-self: center;
+    min-width: 91px;
+    height: 64px;
+    padding: 0 22px;
+    margin-bottom: 46px;
+    border-radius: 5px;
+    border-bottom-width: 5px;
+    border-bottom-color: #AF6D26;
+    background-color: #FFAB43;
+    color: #0B141B;
+}
+.helios-menu .preferences .pref-description {
+    margin-top: 8px;
+    padding-top: 10px;
+    border-top-width: 1px;
+    border-top-color: #304451;
+    font-size: 19px;
+    color: #D6E1E1;
+    white-space: normal;
+    -unity-text-align: upper-left;
+}
+.helios-menu .preferences .pref-original { height: 26px; font-size: 17px; color: #FFBD66; }
+.preferences .pref-keyboard { width: 100%; max-width: 437px; }
+.preferences .keyboard-line { height: 40px; flex-direction: row; align-items: center; }
+.helios-menu .preferences .keyboard-cap {
+    flex-basis: 0;
+    height: 35px;
+    margin: 0 2px;
+    border-bottom-width: 3px;
+    border-bottom-color: #485F6E;
+    border-radius: 3px;
+    background-color: #223643;
+    -unity-text-align: middle-center;
+    font-size: 15px;
+    color: #D7E3E4;
+}
+.helios-menu .preferences .keyboard-cap.lit {
+    border-bottom-color: #AF6D26;
+    background-color: #FFAB43;
+    color: #0B141B;
+    -unity-font-style: bold;
+}
+
+/* The requested action and the pending status are distinct from keyboard focus. */
+.helios-menu .preferences .actions {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 18px;
+    height: 52px;
+    flex-shrink: 0;
+}
+.helios-menu .preferences .pref-status {
+    color: #62E2D6;
+    font-size: 19px;
+    flex-grow: 1;
+    height: 32px;
+    padding-left: 15px;
+    border-left-width: 4px;
+    border-left-color: #62E2D6;
+}
+.helios-menu .preferences .pending .pref-status { color: #FFAB43; border-left-color: #FFAB43; }
+.helios-menu .preferences .actions .action {
+    min-width: 152px;
+    height: 52px;
+    margin-left: 12px;
+    padding: 0 24px;
+    border-width: 1px;
+    border-color: #617683;
+    color: #F2F3EA;
+    background-color: #11202B;
+    justify-content: center;
+}
+.helios-menu .preferences .actions .action-label { font-size: 20px; }
+.helios-menu .preferences .actions.pending #apply { border-color: #62E2D6; color: #62E2D6; }
+.helios-menu .preferences .actions .action.chosen,
+.helios-menu .preferences .actions.pending #apply.chosen {
+    background-color: #FFAB43;
+    border-color: #FFAB43;
+    color: #0B141B;
+}
+.helios-menu .preferences .action.chosen .action-label { color: #0B141B; -unity-font-style: bold; }
+.helios-menu .preferences .action-label { color: #F2F3EA; }
+.helios-menu .preferences .pending #apply .action-label { color: #62E2D6; }
+.helios-menu .preferences .pending #apply.chosen .action-label { color: #0B141B; }
+.helios-menu .preferences .menu-hint { height: 34px; color: #D4DFE1; font-size: 18px; }
+.helios-menu .preferences .menu-hint.error { color: #FF866E; }
+.helios-menu .preferences .menu-keys { display: none; }
+.helios-menu .preferences .pref-guide {
+    height: 38px;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+}
+.helios-menu .preferences .pref-cap {
+    height: 34px;
+    min-width: 34px;
+    padding: 0 8px;
+    margin-right: 4px;
+    background-color: #CADADD;
+    color: #0B141B;
+    border-bottom-color: #8298A0;
+    border-bottom-width: 3px;
+    border-radius: 3px;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+.helios-menu .preferences .pref-cap.arrow { min-width: 37px; font-size: 21px; }
+.helios-menu .preferences .pref-combo { font-size: 20px; color: #F2F3EA; margin-right: 4px; }
+.helios-menu .preferences .pref-legend {
+    margin-left: 5px;
+    margin-right: 24px;
+    color: #E1EAEA;
+    font-size: 18px;
+}

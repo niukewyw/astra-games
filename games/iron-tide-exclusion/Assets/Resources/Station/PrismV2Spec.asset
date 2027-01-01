@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42edca4b2aa47834cac09ef69977651c, type: 3}
+  m_Name: PrismV2Spec
+  m_EditorClassIdentifier: IronTideExclusion.Runtime::WeaponProfile
+  displayName: "\u68F1\u955C"
+  designation: PRISM  /  P7
+  viewModel: {fileID: 8423561261500311364, guid: eac5d25f40de2b542b949d9ba418f5c6, type: 3}
+  hipPosition: {x: 0.188, y: -0.208, z: 0.318}
+  aimPosition: {x: 0, y: -0.125, z: 0.294}
+  reloadOffset: {x: -0.008, y: 0.056, z: 0.057}
+  reloadEuler: {x: -9, y: -13, z: -26}
+  capacity: 30
+  startingReserve: 120
+  interval: 0.125
+  reloadSeconds: 1.15
+  damage: 34
+  falloffStart: 38
+  reach: 90
+  spread: 0
+  projectiles: 1
+  noiseRadius: 26
+  recoil: 1
+  trail: {r: 0.3, g: 0.95, b: 1, a: 1}

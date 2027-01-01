@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42edca4b2aa47834cac09ef69977651c, type: 3}
+  m_Name: MagnetSpec
+  m_EditorClassIdentifier: IronTideExclusion.Runtime::WeaponProfile
+  displayName: "\u78C1\u8F68"
+  designation: MAGNET  /  M6
+  viewModel: {fileID: 5867905462682771168, guid: ed9222be88d65dd448bf5dd95ac4107b, type: 3}
+  hipPosition: {x: 0.188, y: -0.208, z: 0.318}
+  aimPosition: {x: 0, y: -0.125, z: 0.294}
+  reloadOffset: {x: -0.008, y: 0.056, z: 0.057}
+  reloadEuler: {x: -9, y: -13, z: -26}
+  capacity: 5
+  startingReserve: 20
+  interval: 0.66
+  reloadSeconds: 2.15
+  damage: 162
+  falloffStart: 85
+  reach: 90
+  spread: 0
+  projectiles: 1
+  noiseRadius: 31
+  recoil: 2.12
+  trail: {r: 0.24, g: 0.86, b: 1, a: 1}
